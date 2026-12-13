@@ -10,6 +10,7 @@ import { dropLastMove, matchingRows, nextMoves } from './lib/moves';
 import { renderManip, renderPattern } from './lib/markup';
 import KaivelButton from './components/KaivelButton';
 import MoveKeypad from './components/MoveKeypad';
+import MoveLegend from './components/MoveLegend';
 import './app.css';
 
 // The three ways the ATB column can be read. "Limits + refresh" is the default
@@ -329,6 +330,8 @@ export default function App() {
             No pattern matches “{pattern}”.
           </Text>
         )}
+
+        <MoveLegend />
       </Stack>
     </ToolShell>
   );
