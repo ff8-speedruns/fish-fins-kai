@@ -27,8 +27,70 @@
   color: #74c0fc;
 }
 
-.kai-separator {
-  border-right: 1px solid var(--mantine-color-default-border);
+/* One column template for the header and every row. Doubled class beats the
+   ff8-ui flex rule, which loads after this file. Below the minimum width the
+   table scrolls sideways rather than crushing columns. */
+:root {
+  --kai-table-min-width: 49.5rem;
+}
+.ff8-vtable-row.kai-grid,
+.ff8-vtable-head.kai-grid {
+  display: grid;
+  min-width: var(--kai-table-min-width);
+  grid-template-columns:
+    10rem 3.5rem
+    8rem minmax(10rem, 2fr)
+    8rem minmax(10rem, 2fr);
+  align-items: center;
+}
+/* Header and rows share one scroll element, so they always share a width. */
+.kai-table-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  min-width: 100%;
+  width: max-content;
+}
+.kai-table-body {
+  min-width: var(--kai-table-min-width);
+}
+.kai-grid > .kai-group-start {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 1px solid var(--mantine-color-default-border);
+}
+/* Opening and pattern identify the row; they are not instructions. */
+.kai-row-label {
+  font-size: var(--mantine-font-size-xs);
+  color: var(--mantine-color-dimmed);
+}
+.kai-row-label:has(.kai-opening) {
+  display: flex;
+  flex-direction: column;
+}
+.kai-opening {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.7;
+}
+.kai-reset-row {
+  color: var(--mantine-color-dimmed);
+}
+.kai-reset-cell {
+  grid-column: 2 / -1;
+}
+
+.kai-count {
+  white-space: nowrap;
+}
+.kai-number {
+  font-size: var(--mantine-font-size-lg);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.kai-unit {
+  color: var(--mantine-color-dimmed);
 }
 
 .kai-avatar {

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import PropTypes from 'prop-types';
 import { Button, Group, Stack, Text } from '@mantine/core';
-import { FIN_PAIR_GRID, OPENERS, PARTY_MOVES } from '../lib/moves';
+import { FIN_PAIRS, OPENERS, PARTY_MOVES } from '../lib/moves';
 
 const BUTTON_SIZE = 'lg';
 
@@ -13,8 +13,8 @@ const LABELS = {
 
 // Every move keeps a fixed position so runners can tap by muscle memory;
 // moves that cannot come next are disabled rather than hidden. Groups run
-// left to right in fight order, and Clear sits under Undo so a slip cannot
-// wipe the entry. A fin pair with only one possible damage is entered in one
+// left to right in fight order, with extra space before Clear so a slip off
+// Undo does not wipe the entry. A fin pair with only one possible damage is entered in one
 // tap. Remount it (key on the pattern) to forget a half-entered fin move.
 export default function MoveKeypad({ options, onChoose, onUndo, onClear, canUndo }) {
   const [pendingPair, setPendingPair] = useState(null);
@@ -58,14 +58,8 @@ export default function MoveKeypad({ options, onChoose, onUndo, onClear, canUndo
       <Group gap="xl" align="flex-start">
         <Group gap="xs">{OPENERS.map(renderMove)}</Group>
         <Group gap="xs">{PARTY_MOVES.map(renderMove)}</Group>
-        <Stack gap="xs">
-          {FIN_PAIR_GRID.map((row) => (
-            <Group key={row.join()} gap="xs">
-              {row.map(renderPair)}
-            </Group>
-          ))}
-        </Stack>
-        <Stack gap="xs">
+        <Group gap="xs">{FIN_PAIRS.map(renderPair)}</Group>
+        <Group gap="xl">
           <Button size={BUTTON_SIZE} variant="subtle" disabled={!canUndo} onClick={onUndo}>
             {LABELS.undo}
           </Button>
@@ -78,7 +72,7 @@ export default function MoveKeypad({ options, onChoose, onUndo, onClear, canUndo
           >
             {LABELS.clear}
           </Button>
-        </Stack>
+        </Group>
       </Group>
 
       {damages.length > 0 && (

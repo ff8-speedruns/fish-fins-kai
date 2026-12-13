@@ -22,30 +22,79 @@ const MODES = [
   { value: 'refresh', label: 'Refreshes' },
 ];
 
-// Shared between the header and every row so columns always line up.
+// Header labels in column order. Widths live in .kai-grid (app.css) so the
+// header and every row share one grid template. Each fish's columns form a
+// group, ATB first because it is what the runner acts on.
 const COLUMNS = [
-  { key: 'opening', label: 'Opening', flex: '0 0 4.5rem' },
-  { key: 'pattern', label: 'Pattern', flex: '0 0 11rem' },
-  { key: 'fish1', label: '1st Fish', flex: '2 1 10rem' },
-  { key: 'hp1', label: 'HP Needed (Drop)', flex: '0 0 7rem' },
-  { key: 'atb1', label: 'ATB', flex: '0 0 8rem', separator: true },
-  { key: 'fish2', label: '2nd Fish', flex: '2 1 10rem' },
-  { key: 'hp2', label: 'HP Needed (Drop)', flex: '0 0 7rem' },
-  { key: 'atb2', label: 'ATB', flex: '0 0 8rem' },
+  { key: 'pattern', label: 'Pattern' },
+  { key: 'fins', label: 'Fins' },
+  { key: 'atb1', label: 'ATB', groupStart: true },
+  { key: 'fish1', label: 'Manip' },
+  { key: 'atb2', label: 'ATB', groupStart: true },
+  { key: 'fish2', label: 'Manip' },
 ];
+
+const COLUMN_GROUPS = [
+  { key: 'row', label: '', span: 2 },
+  { key: 'fish1', label: '1st Fish', span: 2, groupStart: true },
+  { key: 'fish2', label: '2nd Fish', span: 2, groupStart: true },
+];
+
+// groupStart draws the line that opens a fish's columns.
+const cellClass = ({ groupStart } = {}) =>
+  groupStart ? 'ff8-vtable-cell kai-group-start' : 'ff8-vtable-cell';
+
+// Identifies the row (opening number, then pattern); not an instruction.
+function PatternCell({ index, pattern }) {
+  return (
+    <div role="cell" className="ff8-vtable-cell kai-row-label">
+      <span className="kai-opening">{index}</span>
+      <span>{renderPattern(pattern)}</span>
+    </div>
+  );
+}
+
+PatternCell.propTypes = {
+  index: PropTypes.number.isRequired,
+  pattern: PropTypes.string.isRequired,
+};
+
+// The table grows with its rows up to this height, then scrolls.
+const MAX_TABLE_HEIGHT = 560;
+
+const ATB_UNITS = { limits: 'Limits', limit: 'Limit', refresh: 'Refresh' };
+
+// The count is what the runner reads; the unit stays quiet and never wraps
+// away from its count.
+function Count({ value, unit }) {
+  return (
+    <span className="kai-count">
+      <span className="kai-number">{value}</span>
+      {unit && <span className="kai-unit"> {unit}</span>}
+    </span>
+  );
+}
+
+Count.propTypes = {
+  value: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
+  unit: PropTypes.string,
+};
 
 const AtbCell = memo(function AtbCell({ limits, refreshes, refreshesToLastLimit, mode }) {
   if (mode === 'waves') {
     return (
       <Text size="sm">
-        {Math.max(limits - 1, 0)} Limits +<br />
-        {refreshesToLastLimit} Refresh
+        <Count value={Math.max(limits - 1, 0)} unit={ATB_UNITS.limits} />
+        <span className="kai-unit"> +</span>
+        <br />
+        <Count value={refreshesToLastLimit} unit={ATB_UNITS.refresh} />
       </Text>
     );
   }
 
-  const primary = mode === 'limits' ? `(${limits} Limit)` : refreshes;
-  const secondary = mode === 'limits' ? refreshes : `(${limits} Limit)`;
+  const primary =
+    mode === 'limits' ? <Count value={limits} unit={ATB_UNITS.limit} /> : <Count value={refreshes} />;
+  const secondary = mode === 'limits' ? refreshes : `(${limits} ${ATB_UNITS.limit})`;
 
   return (
     <>
@@ -80,14 +129,11 @@ const ResultRow = memo(function ResultRow({
   reset,
   fish1Sequence,
   fish1Refreshes,
-  fish1hp,
-  fish1drop,
   fish1limits,
   fish1refreshesToLastLimit,
   fish2Sequence,
   fish2Refreshes,
-  fish2hp,
-  fish2drop,
+  totalDrop,
   fish2limits,
   fish2refreshesToLastLimit,
   mode,
@@ -98,18 +144,13 @@ const ResultRow = memo(function ResultRow({
         ref={measureElement}
         data-index={virtualIndex}
         role="row"
-        className="ff8-vtable-row"
+        className="ff8-vtable-row kai-grid kai-reset-row"
         style={{ transform: `translateY(${start}px)` }}
       >
-        <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[0].flex }}>
-          {index}
-        </div>
-        <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[1].flex }}>
-          {renderPattern(pattern)}
-        </div>
-        <div role="cell" className="ff8-vtable-cell" style={{ flex: '5 1 auto' }}>
-          <Text c="red" fw={600}>
-            RESET bc {reset}
+        <PatternCell index={index} pattern={pattern} />
+        <div role="cell" className="ff8-vtable-cell kai-reset-cell">
+          <Text size="sm" c="red">
+            RESET because {reset}
           </Text>
         </div>
       </div>
@@ -121,22 +162,14 @@ const ResultRow = memo(function ResultRow({
       ref={measureElement}
       data-index={virtualIndex}
       role="row"
-      className="ff8-vtable-row"
+      className="ff8-vtable-row kai-grid"
       style={{ transform: `translateY(${start}px)` }}
     >
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[0].flex }}>
-        {index}
+      <PatternCell index={index} pattern={pattern} />
+      <div role="cell" className="ff8-vtable-cell">
+        {totalDrop}
       </div>
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[1].flex }}>
-        {renderPattern(pattern)}
-      </div>
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[2].flex }}>
-        {renderManip(fish1Sequence)}
-      </div>
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[3].flex }}>
-        {fish1hp} ({fish1drop})
-      </div>
-      <div role="cell" className="ff8-vtable-cell kai-separator" style={{ flex: COLUMNS[4].flex }}>
+      <div role="cell" className={cellClass({ groupStart: true })}>
         <AtbCell
           limits={fish1limits}
           refreshes={fish1Refreshes}
@@ -144,19 +177,19 @@ const ResultRow = memo(function ResultRow({
           mode={mode}
         />
       </div>
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[5].flex }}>
-        {renderManip(fish2Sequence)}
+      <div role="cell" className="ff8-vtable-cell">
+        {renderManip(fish1Sequence)}
       </div>
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[6].flex }}>
-        {fish2hp} ({fish2drop})
-      </div>
-      <div role="cell" className="ff8-vtable-cell" style={{ flex: COLUMNS[7].flex }}>
+      <div role="cell" className={cellClass({ groupStart: true })}>
         <AtbCell
           limits={fish2limits}
           refreshes={fish2Refreshes}
           refreshesToLastLimit={fish2refreshesToLastLimit}
           mode={mode}
         />
+      </div>
+      <div role="cell" className="ff8-vtable-cell">
+        {renderManip(fish2Sequence)}
       </div>
     </div>
   );
@@ -171,14 +204,11 @@ ResultRow.propTypes = {
   reset: PropTypes.string,
   fish1Sequence: PropTypes.string,
   fish1Refreshes: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
-  fish1hp: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
-  fish1drop: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   fish1limits: PropTypes.number,
   fish1refreshesToLastLimit: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   fish2Sequence: PropTypes.string,
   fish2Refreshes: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
-  fish2hp: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
-  fish2drop: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
+  totalDrop: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   fish2limits: PropTypes.number,
   fish2refreshesToLastLimit: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   mode: PropTypes.oneOf(['waves', 'limits', 'refresh']),
@@ -196,7 +226,11 @@ export default function App() {
   const [debouncedPattern] = useDebouncedValue(pattern, 150);
 
   const results = useMemo(
-    () => matchingRows(rows, debouncedPattern).map((row) => buildRow(row, debouncedQhp)),
+    // Playable rows first; resets only say which openings to skip.
+    () =>
+      matchingRows(rows, debouncedPattern)
+        .map((row) => buildRow(row, debouncedQhp))
+        .toSorted((a, b) => Boolean(a.reset) - Boolean(b.reset)),
     [debouncedPattern, debouncedQhp]
   );
 
@@ -208,6 +242,9 @@ export default function App() {
   // Rows vary in height - manip text wraps at different lengths, and RESET
   // rows are shorter than normal ones - so we estimate up front and let the
   // virtualizer measure each row's real rendered height and adjust.
+  // ponytail: the sticky header sits above the rows inside the scroll element
+  // without a scrollMargin, so the visible range is off by the header's ~2 rows;
+  // overscan covers it. Pass scrollMargin if scrollToIndex is ever used.
   // eslint-disable-next-line react-hooks/incompatible-library
   const virtualizer = useVirtualizer({
     count: results.length,
@@ -275,23 +312,32 @@ export default function App() {
         </Group>
 
         <Box className="ff8-vtable" role="table" aria-label="Fish fin patterns">
-          <div className="ff8-vtable-head" role="row">
-            {COLUMNS.map((column) => (
-              <div
-                key={column.key}
-                role="columnheader"
-                className={column.separator ? 'ff8-vtable-cell kai-separator' : 'ff8-vtable-cell'}
-                style={{ flex: column.flex }}
-              >
-                {column.label}
+          <div ref={scrollRef} className="ff8-vtable-scroll" style={{ maxHeight: MAX_TABLE_HEIGHT }}>
+            <div role="rowgroup" className="kai-table-head">
+              <div className="ff8-vtable-head kai-grid" role="row">
+                {COLUMN_GROUPS.map((group) => (
+                  <div
+                    key={group.key}
+                    role="columnheader"
+                    className={cellClass(group)}
+                    style={{ gridColumn: `span ${group.span}` }}
+                  >
+                    {group.label}
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+              <div className="ff8-vtable-head kai-grid" role="row">
+                {COLUMNS.map((column) => (
+                  <div key={column.key} role="columnheader" className={cellClass(column)}>
+                    {column.label}
+                  </div>
+                ))}
+              </div>
+            </div>
 
-          <div ref={scrollRef} className="ff8-vtable-scroll" style={{ height: 560 }}>
             <div
               role="rowgroup"
-              className="ff8-vtable-body"
+              className="ff8-vtable-body kai-table-body"
               style={{ height: virtualizer.getTotalSize() }}
             >
               {virtualizer.getVirtualItems().map((virtualRow) => {
@@ -307,14 +353,11 @@ export default function App() {
                     reset={row.reset}
                     fish1Sequence={row.fish1Sequence}
                     fish1Refreshes={row.fish1Refreshes}
-                    fish1hp={row.fish1hp}
-                    fish1drop={row.fish1drop}
                     fish1limits={row.fish1limits}
                     fish1refreshesToLastLimit={row.fish1refreshesToLastLimit}
                     fish2Sequence={row.fish2Sequence}
                     fish2Refreshes={row.fish2Refreshes}
-                    fish2hp={row.fish2hp}
-                    fish2drop={row.fish2drop}
+                    totalDrop={row.totalDrop}
                     fish2limits={row.fish2limits}
                     fish2refreshesToLastLimit={row.fish2refreshesToLastLimit}
                     mode={mode}

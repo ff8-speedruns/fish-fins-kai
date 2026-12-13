@@ -4,11 +4,7 @@
 // Openers only ever appear as the first move.
 export const OPENERS = ['S', 'B'];
 export const PARTY_MOVES = ['sa', 'qa'];
-// Rows are the pair's first letter, columns its second.
-export const FIN_PAIR_GRID = [
-  ['SS', 'SQ'],
-  ['QS', 'QQ'],
-];
+export const FIN_PAIRS = ['SS', 'SQ', 'QS', 'QQ'];
 
 const NOTE = /\*[^*]*\*/g;
 const FIN_MOVE = /^([SQ]{2})(\d+)$/;

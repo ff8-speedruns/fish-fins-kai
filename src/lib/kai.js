@@ -72,7 +72,7 @@ export function buildRow(row, qhpInput) {
     return {
       index: row.index,
       pattern: row.pattern,
-      reset: qHPAfterDamage > row.hp1 ? 'Q HP too high' : 'Q Dead',
+      reset: qHPAfterDamage > row.hp1 ? "Quistis's HP is too high" : 'Quistis dies',
     };
   }
 
@@ -86,7 +86,6 @@ export function buildRow(row, qhpInput) {
     fish1Sequence: row.manip_1 ?? '?',
     fish1Refreshes: row.skip_1 ?? '?',
     fish1hp: row.hp1 ?? '?',
-    fish1drop: row.drop1 ?? '?',
     fish1limits: limits1.limits,
   };
   built.fish1refreshesToLastLimit =
@@ -104,10 +103,13 @@ export function buildRow(row, qhpInput) {
   built.fish2Sequence = source.manip ?? '?';
   built.fish2Refreshes = source.skip ?? '?';
   built.fish2hp = source.hp ?? '?';
-  built.fish2drop = source.drop ?? '?';
   built.fish2limits = source.limits.limits;
   built.fish2refreshesToLastLimit =
     source.limits.limits <= 1 ? built.fish2Refreshes : source.limits.refreshesToLastLimit;
+
+  // Runners only need the fins the whole manip yields, not the split per fish.
+  const bothDropsKnown = Number.isFinite(row.drop1) && Number.isFinite(source.drop);
+  built.totalDrop = bothDropsKnown ? row.drop1 + source.drop : '?';
 
   return built;
 }
