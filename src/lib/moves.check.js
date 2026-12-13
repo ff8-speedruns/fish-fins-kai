@@ -4,14 +4,22 @@
 // moves that differs only by its *[...]* note).
 import assert from 'node:assert/strict';
 import rows from '../data/kaivel.json' with { type: 'json' };
-import { FIN_PAIRS, PARTY_MOVES, dropLastMove, matchingRows, nextMoves, patternMoves } from './moves.js';
+import {
+  FIN_PAIR_GRID,
+  OPENERS,
+  PARTY_MOVES,
+  dropLastMove,
+  matchingRows,
+  nextMoves,
+  patternMoves,
+} from './moves.js';
 
 function tap(pattern, move) {
   const options = nextMoves(matchingRows(rows, pattern), pattern);
-  if (PARTY_MOVES.includes(move)) return options.party.get(move);
+  if ([...OPENERS, ...PARTY_MOVES].includes(move)) return options.party.get(move);
 
   const pair = move.slice(0, 2);
-  assert.ok(FIN_PAIRS.includes(pair), `no button for move "${move}"`);
+  assert.ok(FIN_PAIR_GRID.flat().includes(pair), `no button for move "${move}"`);
   return options.fins.get(pair)?.find(({ damage }) => damage === Number(move.slice(2)))?.pattern;
 }
 

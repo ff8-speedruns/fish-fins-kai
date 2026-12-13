@@ -1,8 +1,14 @@
 // A pattern is a space-separated list of moves: party moves (sa, qa, and the
 // S/B openers) and fin moves, a target pair plus damage (e.g. SQ17). A few
 // patterns end in a *[...]* note that is not a move.
-export const PARTY_MOVES = ['sa', 'qa', 'S', 'B'];
-export const FIN_PAIRS = ['SS', 'SQ', 'QS', 'QQ'];
+// Openers only ever appear as the first move.
+export const OPENERS = ['S', 'B'];
+export const PARTY_MOVES = ['sa', 'qa'];
+// Rows are the pair's first letter, columns its second.
+export const FIN_PAIR_GRID = [
+  ['SS', 'SQ'],
+  ['QS', 'QQ'],
+];
 
 const NOTE = /\*[^*]*\*/g;
 const FIN_MOVE = /^([SQ]{2})(\d+)$/;
