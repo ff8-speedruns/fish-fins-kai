@@ -58,13 +58,6 @@ export function limitsBetweenRng(rngStart, rngEnd, currentHp, maxHp) {
   return result;
 }
 
-export function matchingRows(rows, pattern) {
-  const needle = pattern.trim().replace(/ /g, '').toLowerCase();
-  return rows.filter((row) =>
-    row.pattern.toLowerCase().replace(/ /g, '').startsWith(needle)
-  );
-}
-
 /**
  * Turns a data row plus the runner's pre-fight Quistis HP into everything the
  * results table needs. A row is a "reset" when Quistis would die or would be

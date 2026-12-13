@@ -5,9 +5,11 @@ import { useDebouncedValue } from '@mantine/hooks';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import { ToolShell } from '@ff8-speedruns/ui';
 import rows from './data/kaivel.json';
-import { buildRow, matchingRows } from './lib/kai';
+import { buildRow } from './lib/kai';
+import { dropLastMove, matchingRows, nextMoves } from './lib/moves';
 import { renderManip, renderPattern } from './lib/markup';
 import KaivelButton from './components/KaivelButton';
+import MoveKeypad from './components/MoveKeypad';
 import './app.css';
 
 // The three ways the ATB column can be read. "Limits + refresh" is the default
@@ -197,6 +199,9 @@ export default function App() {
     [debouncedPattern, debouncedQhp]
   );
 
+  // Not debounced: the keypad must reflect each tap immediately.
+  const moveOptions = useMemo(() => nextMoves(matchingRows(rows, pattern), pattern), [pattern]);
+
   const scrollRef = useRef(null);
 
   // Rows vary in height - manip text wraps at different lengths, and RESET
@@ -244,6 +249,15 @@ export default function App() {
             style={{ flex: 1 }}
           />
         </Group>
+
+        <MoveKeypad
+          key={pattern}
+          options={moveOptions}
+          onChoose={setPattern}
+          onUndo={() => setPattern(dropLastMove(pattern))}
+          onClear={() => setPattern('')}
+          canUndo={pattern.trim() !== ''}
+        />
 
         <Group justify="space-between" align="flex-end">
           <Stack gap={2}>
