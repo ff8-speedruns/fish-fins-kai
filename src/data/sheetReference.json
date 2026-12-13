@@ -1,0 +1,85 @@
+{
+	"fin_drop_rngs": [
+		{
+			"rng": 1,
+			"max_quistis_hp": 61,
+			"fins": 3
+		},
+		{
+			"rng": 16,
+			"max_quistis_hp": 151,
+			"fins": 2
+		},
+		{
+			"rng": 56,
+			"max_quistis_hp": 62,
+			"fins": 3
+		},
+		{
+			"rng": 90,
+			"max_quistis_hp": 39,
+			"fins": 2
+		},
+		{
+			"rng": 96,
+			"max_quistis_hp": 69,
+			"fins": 2
+		},
+		{
+			"rng": 137,
+			"max_quistis_hp": 95,
+			"fins": 3
+		},
+		{
+			"rng": 144,
+			"max_quistis_hp": 36,
+			"fins": 2
+		},
+		{
+			"rng": 167,
+			"max_quistis_hp": 24,
+			"fins": 3
+		},
+		{
+			"rng": 177,
+			"max_quistis_hp": 113,
+			"fins": 3
+		},
+		{
+			"rng": 216,
+			"max_quistis_hp": 118,
+			"fins": 2
+		},
+		{
+			"rng": 219,
+			"max_quistis_hp": 4,
+			"fins": 3
+		},
+		{
+			"rng": 228,
+			"max_quistis_hp": 157,
+			"fins": 3
+		},
+		{
+			"rng": 243,
+			"max_quistis_hp": 151,
+			"fins": 2
+		},
+		{
+			"rng": 248,
+			"max_quistis_hp": 22,
+			"fins": 3
+		},
+		{
+			"rng": 255,
+			"max_quistis_hp": 54,
+			"fins": 2
+		}
+	],
+	"atb_per_frame": {
+		"quistis": 50,
+		"squall": 51,
+		"low_level_fish": 34,
+		"high_level_fish": 35
+	}
+}

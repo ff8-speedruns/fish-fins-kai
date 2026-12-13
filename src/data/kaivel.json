@@ -22,7 +22,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > SS54",
+		"pingval_index": 249,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 2320,
+			"fish2": 2880
+		},
+		"rng_path_opening": "0 > 1 > 2 > 3 > 9",
+		"rng_path_1": "9 > 15 > 16 > 21 > 26 > 28 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 1,
@@ -45,7 +58,41 @@
 		"rng_start_1": 11,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > QS36 > Q atb",
+		"pingval_index": 250,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3720,
+			"quistis": 0,
+			"fish1": 1480,
+			"fish2": 1600
+		},
+		"rng_path_opening": "1 > 2 > 3 > 9",
+		"rng_path_1": "9 > 11 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"78",
+			"251 --> 252 --> 1",
+			"212",
+			"230",
+			"203",
+			"243",
+			"222",
+			"107"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"76",
+			"146",
+			"56",
+			"251 --> 252 --> 1",
+			"212",
+			"230",
+			"203",
+			"243",
+			"3"
+		]
 	},
 	{
 		"index": 2,
@@ -70,7 +117,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > QS54 > S atb",
+		"pingval_index": 251,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2320,
+			"quistis": 3720,
+			"fish1": 2880,
+			"fish2": 2600
+		},
+		"rng_path_opening": "2 > 3 > 9",
+		"rng_path_1": "9 > 10 > 15 > 16 > 21 > 26 > 27 > 29 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"143",
+			"103",
+			"38",
+			"65",
+			"51",
+			"183",
+			"186",
+			"252 --> 253 --> 2"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 3,
@@ -93,7 +164,41 @@
 		"rng_start_1": 13,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Struck First > QS36 > S atb > Q atb",
+		"pingval_index": 252,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "4 > 9 > 10 > 11",
+		"rng_path_1": "11 > 13 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"172",
+			"0",
+			"59",
+			"252 --> 254 --> 4",
+			"136",
+			"225",
+			"198",
+			"147"
+		],
+		"rng_slot_chosen": 3,
+		"other_rngs": [
+			"169",
+			"195",
+			"167",
+			"182",
+			"0",
+			"59",
+			"254 --> 4",
+			"136",
+			"6"
+		]
 	},
 	{
 		"index": 4,
@@ -118,7 +223,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > SQ17 > QQ18 > Q atb",
+		"pingval_index": 253,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 2320,
+			"fish2": 2880
+		},
+		"rng_path_opening": "4 > 5 > 10 > 15",
+		"rng_path_1": "15 > 16 > 21 > 26 > 28 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 5,
@@ -141,7 +259,19 @@
 		"rng_start_1": 15,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Back Attack > SS34 > S atb > Q atb",
+		"pingval_index": 254,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "6 > 7 > 12 >13",
+		"rng_path_1": "13 > 15 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60"
 	},
 	{
 		"index": 6,
@@ -166,7 +296,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Back Attack > QS34 > S atb > Q atb",
+		"pingval_index": 255,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "7 > 12 > 13 > 14",
+		"rng_path_1": "14 > 19 > 24 > 26 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"254",
+			"30",
+			"237",
+			"138",
+			"68",
+			"158",
+			"5",
+			"0 --> 1 --> 7"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 7,
@@ -191,7 +345,31 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > SQ18 > S atb",
+		"pingval_index": 0,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2600,
+			"fish1": 40,
+			"fish2": 2680
+		},
+		"rng_path_opening": "7 > 8 > 13",
+		"rng_path_1": "13 > 14 > 19 > 24 > 25 > 27 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"170",
+			"167",
+			"182",
+			"1 --> 2 --> 7",
+			"59",
+			"252",
+			"136",
+			"225"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 8,
@@ -216,7 +394,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "QQ26 > S atb > Q atb > SQ27",
+		"pingval_index": 1,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3120,
+			"quistis": 0,
+			"fish1": 3440,
+			"fish2": 240
+		},
+		"rng_path_opening": "8 > 13 > 14 > 19",
+		"rng_path_1": "19 > 24 > 26 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"16",
+			"3 --> 8",
+			"193",
+			"174",
+			"127",
+			"72",
+			"123",
+			"177"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 9,
@@ -241,7 +443,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > QQ18 > S atb > QS18",
+		"pingval_index": 2,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 40,
+			"quistis": 3120,
+			"fish1": 2680,
+			"fish2": 0
+		},
+		"rng_path_opening": "9 > 10 > 15 > 16 > 21",
+		"rng_path_1": "21 > 26 > 27 > 29 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 10,
@@ -266,7 +481,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > QQ27 > SS26 > QS25",
+		"pingval_index": 3,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3440,
+			"quistis": 40,
+			"fish1": 240,
+			"fish2": 1240
+		},
+		"rng_path_opening": "10 > 11 > 12 > 13 > 14 > 19 > 24 > 25 > 26 > 31",
+		"rng_path_1": "31 > 32 > 33 > 38 > 40 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"5 --> 10",
+			"5",
+			"255",
+			"92",
+			"199",
+			"106",
+			"202",
+			"99"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 11,
@@ -291,7 +530,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > SQ27 > QS18",
+		"pingval_index": 4,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2680,
+			"quistis": 3440,
+			"fish1": 0,
+			"fish2": 480
+		},
+		"rng_path_opening": "11 > 12 > 13 > 14 > 19 > 24",
+		"rng_path_1": "24 > 25 > 26 > 31 > 32 > 34 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"190",
+			"119",
+			"226",
+			"181",
+			"5 --> 6 --> 11",
+			"224",
+			"26",
+			"140"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 12,
@@ -316,7 +579,42 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > QQ27 > SS18",
+		"pingval_index": 5,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 240,
+			"quistis": 2680,
+			"fish1": 1240,
+			"fish2": 3720
+		},
+		"rng_path_opening": "12 >  13 > 14 > 19 > 24",
+		"rng_path_1": "24 > 25 > 26 > 31 > 32 > 34 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"6 --> 7 --> 12",
+			"92",
+			"199",
+			"106",
+			"202",
+			"99",
+			"6",
+			"240"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"1",
+			"68",
+			"158",
+			"5 --> 7 --> 12",
+			"255",
+			"92",
+			"199",
+			"106",
+			"3"
+		]
 	},
 	{
 		"index": 13,
@@ -341,7 +639,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > SS26 > QQ26",
+		"pingval_index": 6,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 240,
+			"fish1": 480,
+			"fish2": 1520
+		},
+		"rng_path_opening": "13 > 14 > 15 > 16 > 21 > 26",
+		"rng_path_1": "26 > 31 > 32 > 34 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"6",
+			"199",
+			"106",
+			"202",
+			"99",
+			"7 --> 8 --> 13",
+			"240",
+			"35"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 14,
@@ -366,7 +688,31 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "QQ18 > SS18 > S atb > Q atb",
+		"pingval_index": 7,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1250,
+			"quistis": 0,
+			"fish1": 3720,
+			"fish2": 3560
+		},
+		"rng_path_opening": "14 > 19 > 24 > 25",
+		"rng_path_1": "25 > 27 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"8 --> 9 --> 14",
+			"106",
+			"202",
+			"99",
+			"6",
+			"240",
+			"35",
+			"248"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 15,
@@ -391,7 +737,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Struck First > QS26 > SQ26 > S atb > Q atb > QS27",
+		"pingval_index": 8,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "16 > 21 > 26 > 27 > 32",
+		"rng_path_1": "32 > 33 > 38 > 40 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 16,
@@ -416,7 +775,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > QS17 > SQ26 > Q atb",
+		"pingval_index": 9,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3720,
+			"quistis": 480,
+			"fish1": 3560,
+			"fish2": 2320
+		},
+		"rng_path_opening": "16 > 17 > 23 > 28",
+		"rng_path_1": "28 > 30 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 17,
@@ -441,7 +813,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > QS25 > SQ18",
+		"pingval_index": 10,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1520,
+			"quistis": 3720,
+			"fish1": 600,
+			"fish2": 0
+		},
+		"rng_path_opening": "17 > 18 > 23 > 28 > 33",
+		"rng_path_1": "28 > 33 > 34 > 36 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 18,
@@ -466,7 +851,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > QS26 > Q atb",
+		"pingval_index": 11,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3560,
+			"quistis": 1520,
+			"fish1": 2320,
+			"fish2": 0
+		},
+		"rng_path_opening": "18 > 19 > 24",
+		"rng_path_1": "24 > 25 > 26 > 31 > 33 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 19,
@@ -491,7 +889,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > SS17 > S atb",
+		"pingval_index": 12,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 600,
+			"quistis": 3560,
+			"fish1": 0,
+			"fish2": 3000
+		},
+		"rng_path_opening": "19 > 20 > 25",
+		"rng_path_1": "25 > 26 > 31 > 32 > 34 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"14 --> 19",
+			"35",
+			"248",
+			"229",
+			"168",
+			"1",
+			"193",
+			"174"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 20,
@@ -516,7 +938,31 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Back Attack > QQ52 > SS50 > S atb > Q atb",
+		"pingval_index": 13,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "21 > 26 > 31 > 32",
+		"rng_path_1": "32 > 34 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"245",
+			"155",
+			"54",
+			"83",
+			"46",
+			"141",
+			"14 --> 15 --> 21",
+			"82"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 21,
@@ -541,7 +987,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "SQ26 > Q atb > QS18 > S atb",
+		"pingval_index": 14,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2320,
+			"fish1": 3000,
+			"fish2": 3040
+		},
+		"rng_path_opening": "21 > 26 > 27 > 32 > 33 > 38",
+		"rng_path_1": "32 > 33 > 38 > 39 > 41 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 22,
@@ -566,7 +1025,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > SS17 > QS26",
+		"pingval_index": 15,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 3640,
+			"fish2": 0
+		},
+		"rng_path_opening": "22 > 23 > 24 > 25 > 26 > 31 > 32 > 33 > 38",
+		"rng_path_1": "38 > 43 > 45 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 23,
@@ -591,7 +1063,31 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > QS25 > SS26",
+		"pingval_index": 16,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3000,
+			"quistis": 0,
+			"fish1": 3040,
+			"fish2": 2160
+		},
+		"rng_path_opening": "23 > 24 > 25 > 26 > 31 > 32 > 33 > 38",
+		"rng_path_1": "38 > 43 > 45 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"249",
+			"141",
+			"13",
+			"82",
+			"18 --> 23",
+			"102",
+			"30",
+			"237"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 24,
@@ -616,7 +1112,42 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > QS17 > SS18 > QQ36",
+		"pingval_index": 17,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3640,
+			"quistis": 3000,
+			"fish1": 0,
+			"fish2": 2040
+		},
+		"rng_path_opening": "24 > 25 > 26 > 31 > 32 > 33 > 38 > 43",
+		"rng_path_1": "43 > 44 > 45 > 50 > 52 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"54",
+			"19 --> 24",
+			"175",
+			"112",
+			"205",
+			"77",
+			"52",
+			"73"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"53",
+			"219",
+			"18 --> 19 --> 24",
+			"175",
+			"112",
+			"205",
+			"77",
+			"52",
+			"2"
+		]
 	},
 	{
 		"index": 25,
@@ -641,7 +1172,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > QS25 > SS26",
+		"pingval_index": 18,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3040,
+			"quistis": 3640,
+			"fish1": 2160,
+			"fish2": 2040
+		},
+		"rng_path_opening": "25 > 26 > 31 > 32 > 33 > 38",
+		"rng_path_1": "38 > 43 > 44 > 46 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 26,
@@ -666,7 +1210,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > QS18 > S atb",
+		"pingval_index": 19,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3040,
+			"fish1": 2040,
+			"fish2": 80
+		},
+		"rng_path_opening": "26 > 27 > 32",
+		"rng_path_1": "32 > 33 > 38 > 39 > 41 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 27,
@@ -691,7 +1248,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > QQ27 > Q atb",
+		"pingval_index": 20,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2160,
+			"quistis": 0,
+			"fish1": 2040,
+			"fish2": 920
+		},
+		"rng_path_opening": "27 > 28 > 33",
+		"rng_path_1": "33 > 38 > 40 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 28,
@@ -716,7 +1286,31 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Back Attack > S atb > Q atb > SS52",
+		"pingval_index": 21,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "29 > 30 > 31 > 32 > 33 > 38",
+		"rng_path_1": "38 > 40 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"122",
+			"22 --> 23 --> 29",
+			"116",
+			"137",
+			"189",
+			"209",
+			"162",
+			"117"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 29,
@@ -741,7 +1335,31 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > QS18 > SQ36",
+		"pingval_index": 22,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2040,
+			"quistis": 2040,
+			"fish1": 920,
+			"fish2": 2440
+		},
+		"rng_path_opening": "29 > 30 > 31 > 32 > 33 > 38 > 43",
+		"rng_path_1": "43 > 44 > 45 > 50 > 52 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"23 --> 24 --> 29",
+			"177",
+			"220",
+			"9",
+			"34",
+			"109",
+			"125",
+			"238"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 30,
@@ -766,7 +1384,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > QS26 > SQ52",
+		"pingval_index": 23,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 80,
+			"quistis": 2040,
+			"fish1": 3520,
+			"fish2": 0
+		},
+		"rng_path_opening": "30 > 31 > 32 > 33 > 38 > 43",
+		"rng_path_1": "43 > 44 > 45 > 50 > 51 > 53 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 31,
@@ -791,7 +1422,42 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > QS17 > SQ17",
+		"pingval_index": 24,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 920,
+			"quistis": 80,
+			"fish1": 2440,
+			"fish2": 2000
+		},
+		"rng_path_opening": "31 > 32 > 33 > 34 > 39 > 40 > 41 > 47",
+		"rng_path_1": "47 > 52 > 54 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"108",
+			"242",
+			"25 --> 26 --> 31",
+			"218",
+			"135",
+			"161",
+			"97",
+			"111"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"103",
+			"172",
+			"91",
+			"131",
+			"40",
+			"118",
+			"242",
+			"25 --> 26 --> 31",
+			"7"
+		]
 	},
 	{
 		"index": 32,
@@ -816,7 +1482,42 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > SS18 > Q atb > QQ52",
+		"pingval_index": 25,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3520,
+			"quistis": 920,
+			"fish1": 0,
+			"fish2": 2960
+		},
+		"rng_path_opening": "32 > 33 > 38 > 43",
+		"rng_path_1": "43 > 44 > 45 > 50 > 52 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94",
+		"rng_slots": [
+			"168",
+			"26 --> 27 --> 32",
+			"195",
+			"167",
+			"182",
+			"0",
+			"59",
+			"252"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"162",
+			"128",
+			"101",
+			"95",
+			"14",
+			"39",
+			"185",
+			"26 --> 27 --> 32",
+			"7"
+		]
 	},
 	{
 		"index": 33,
@@ -841,7 +1542,42 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Q atb > S atb > QS17 > SQ17",
+		"pingval_index": 26,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2440,
+			"quistis": 3520,
+			"fish1": 2000,
+			"fish2": 0
+		},
+		"rng_path_opening": "33 > 34 > 39 > 40 > 41 > 47",
+		"rng_path_1": "47 > 52 > 53 > 55 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94",
+		"rng_slots": [
+			"195",
+			"27 --> 28 --> 33",
+			"140",
+			"143",
+			"180",
+			"204",
+			"249",
+			"96"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"189",
+			"253",
+			"119",
+			"226",
+			"181",
+			"4",
+			"224",
+			"27 --> 28 --> 33",
+			"7"
+		]
 	},
 	{
 		"index": 34,
@@ -866,7 +1602,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "QS17 > Q atb > S atb",
+		"pingval_index": 27,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2440,
+			"fish1": 2960,
+			"fish2": 1200
+		},
+		"rng_path_opening": "34 > 39 > 40",
+		"rng_path_1": "40 > 41 > 47 > 48 > 50 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 35,
@@ -891,7 +1640,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > SQ36",
+		"pingval_index": 28,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2000,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "35 > 36 > 37 > 43",
+		"rng_path_1": "43 > 44 > 45 > 50 > 52 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 36,
@@ -916,7 +1678,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "S atb > Q atb > SQ52",
+		"pingval_index": 29,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2960,
+			"quistis": 2000,
+			"fish1": 1200,
+			"fish2": 1840
+		},
+		"rng_path_opening": "36 > 37 > 43",
+		"rng_path_1": "43 > 44 > 45 > 50 > 52 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 37,
@@ -941,7 +1716,20 @@
 		"rng_start_2": 68,
 		"rng_end_2": 96,
 		"rng_start_3": 68,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "Back Attack > QQ72 > S atb > Q atb",
+		"pingval_index": 30,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "38 > 43 > 44 > 45",
+		"rng_path_1": "45 > 47 > 56 > 60",
+		"rng_path_2": "60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_3": "60 > 65 > 66 > 68 > 90 > 94"
 	},
 	{
 		"index": 38,
@@ -964,7 +1752,30 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > SQ25 > QS25",
+		"pingval_index": 31,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1200,
+			"quistis": 0,
+			"fish1": 1840,
+			"fish2": 2160
+		},
+		"rng_path_opening": "38 > 39 > 40 > 41 > 47 > 52",
+		"rng_path_1": "52 > 53 > 58 > 59 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"94",
+			"87",
+			"66",
+			"149",
+			"12",
+			"121",
+			"37",
+			"32 --> 33 --> 38"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 39,
@@ -987,7 +1798,30 @@
 		"rng_start_1": 68,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > SQ17 > QS17",
+		"pingval_index": 32,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1200,
+			"fish1": 1320,
+			"fish2": 0
+		},
+		"rng_path_opening": "39 > 40 > 41 > 47 > 52",
+		"rng_path_1": "52 > 53 > 58 > 59 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"137",
+			"34 --> 39",
+			"8",
+			"86",
+			"160",
+			"80",
+			"58",
+			"103"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 40,
@@ -1010,7 +1844,30 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > QQ25 > SS17 > Q atb",
+		"pingval_index": 33,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1840,
+			"quistis": 0,
+			"fish1": 2160,
+			"fish2": 1480
+		},
+		"rng_path_opening": "40 > 41 > 47 > 52",
+		"rng_path_1": "52 > 53 > 58 > 59 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"43",
+			"208",
+			"67",
+			"216",
+			"154",
+			"71",
+			"93",
+			"34 --> 35 --> 40"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 41,
@@ -1033,7 +1890,41 @@
 		"rng_start_1": 68,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > SQ25 > S atb > QS17",
+		"pingval_index": 34,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1320,
+			"quistis": 1840,
+			"fish1": 0,
+			"fish2": 2360
+		},
+		"rng_path_opening": "41 > 42 > 47 > 52",
+		"rng_path_1": "52 > 53 > 58 > 59 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"21",
+			"123",
+			"177",
+			"220",
+			"9",
+			"35 --> 36 --> 41",
+			"109",
+			"125"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"20",
+			"72",
+			"123",
+			"177",
+			"220",
+			"9",
+			"36 --> 41",
+			"109",
+			"6"
+		]
 	},
 	{
 		"index": 42,
@@ -1056,7 +1947,30 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > QS17 > SS25",
+		"pingval_index": 35,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2160,
+			"quistis": 1320,
+			"fish1": 1480,
+			"fish2": 0
+		},
+		"rng_path_opening": "42 > 43 > 44 > 45 > 50 > 55",
+		"rng_path_1": "55 > 60 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"36 --> 37 --> 42",
+			"122",
+			"223",
+			"142",
+			"84",
+			"108",
+			"27",
+			"192"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 43,
@@ -1079,7 +1993,30 @@
 		"rng_start_1": 68,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > SS25 > QS25",
+		"pingval_index": 36,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2160,
+			"fish1": 2360,
+			"fish2": 0
+		},
+		"rng_path_opening": "43 > 44 > 45 > 50 > 55",
+		"rng_path_1": "55 > 60 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"30",
+			"88",
+			"213",
+			"85",
+			"38 --> 43",
+			"57",
+			"122",
+			"223"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 44,
@@ -1102,7 +2039,41 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > QS25 > SS17",
+		"pingval_index": 37,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1480,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "44 > 45 > 50 > 55",
+		"rng_path_1": "55 > 60 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"39 --> 44",
+			"142",
+			"84",
+			"108",
+			"27",
+			"192",
+			"11",
+			"208"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"97",
+			"12",
+			"121",
+			"39 --> 44",
+			"31",
+			"188",
+			"231",
+			"172",
+			"3"
+		]
 	},
 	{
 		"index": 45,
@@ -1125,7 +2096,19 @@
 		"rng_start_1": 69,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Struck First > QS26 > SQ27 > S atb > Q atb",
+		"pingval_index": 38,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "46 > 51 > 56 > 57",
+		"rng_path_1": "57 > 62 > 67 > 69 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141"
 	},
 	{
 		"index": 46,
@@ -1148,7 +2131,19 @@
 		"rng_start_1": 68,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > SS25 > S atb",
+		"pingval_index": 39,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2360,
+			"fish1": 0,
+			"fish2": 2280
+		},
+		"rng_path_opening": "46 > 47 > 52",
+		"rng_path_1": "52 > 53 > 58 > 59 > 65 > 66 > 68 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141"
 	},
 	{
 		"index": 47,
@@ -1171,7 +2166,19 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QS25 > S atb > Q atb > SQ26",
+		"pingval_index": 40,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 1640,
+			"fish2": 0
+		},
+		"rng_path_opening": "47 > 52 > 53 > 58",
+		"rng_path_1": "58 > 59 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141"
 	},
 	{
 		"index": 48,
@@ -1194,7 +2201,19 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QS25 > S atb > Q atb > SS26",
+		"pingval_index": 41,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 2280,
+			"fish2": 520
+		},
+		"rng_path_opening": "48 > 54 > 55 > 60",
+		"rng_path_1": "60 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 49,
@@ -1217,7 +2236,30 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "SS25 > S atb > Q atb > QS26",
+		"pingval_index": 42,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1640,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 3120
+		},
+		"rng_path_opening": "49 > 54 > 55 > 60",
+		"rng_path_1": "60 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"218",
+			"53",
+			"148",
+			"150",
+			"134",
+			"113",
+			"211",
+			"42 --> 44 --> 49"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 50,
@@ -1240,7 +2282,19 @@
 		"rng_start_1": 69,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > SQ19",
+		"pingval_index": 43,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2280,
+			"quistis": 1640,
+			"fish1": 520,
+			"fish2": 1720
+		},
+		"rng_path_opening": "50 > 51 > 56 > 62",
+		"rng_path_1": "62 > 67 > 69 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141"
 	},
 	{
 		"index": 51,
@@ -1263,7 +2317,19 @@
 		"rng_start_1": 70,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QQ27 > Q atb > SQ24 > S atb",
+		"pingval_index": 44,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2280,
+			"fish1": 3120,
+			"fish2": 1720
+		},
+		"rng_path_opening": "51 > 56 > 57 > 62",
+		"rng_path_1": "62 > 67 > 68 > 70 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 52,
@@ -1286,7 +2352,41 @@
 		"rng_start_1": 72,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > QS18 > SS27",
+		"pingval_index": 45,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 520,
+			"quistis": 0,
+			"fish1": 1720,
+			"fish2": 720
+		},
+		"rng_path_opening": "52 > 53 > 54 > 55 > 60 > 65",
+		"rng_path_1": "65 > 70 > 72 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"59",
+			"52",
+			"73",
+			"114",
+			"145",
+			"47 --> 52",
+			"98",
+			"151"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"57",
+			"205",
+			"77",
+			"52",
+			"73",
+			"114",
+			"145",
+			"46 --> 47 --> 52",
+			"7"
+		]
 	},
 	{
 		"index": 53,
@@ -1309,7 +2409,19 @@
 		"rng_start_1": 67,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > SS18",
+		"pingval_index": 46,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3120,
+			"quistis": 520,
+			"fish1": 1720,
+			"fish2": 1560
+		},
+		"rng_path_opening": "53 > 54 > 55 > 60",
+		"rng_path_1": "60 > 65 > 67 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 54,
@@ -1332,7 +2444,30 @@
 		"rng_start_1": 73,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > SS26 > S atb > QS27",
+		"pingval_index": 47,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1720,
+			"quistis": 3120,
+			"fish1": 720,
+			"fish2": 3200
+		},
+		"rng_path_opening": "54 > 55 > 60 > 65",
+		"rng_path_1": "65 > 70 > 71 > 73 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"181",
+			"217",
+			"184",
+			"19",
+			"105",
+			"48 --> 49 --> 54",
+			"100",
+			"18"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 55,
@@ -1355,7 +2490,30 @@
 		"rng_start_1": 75,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > QQ17 > SS18",
+		"pingval_index": 48,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1720,
+			"quistis": 1720,
+			"fish1": 1560,
+			"fish2": 0
+		},
+		"rng_path_opening": "55 > 56 > 62 > 67",
+		"rng_path_1": "67 > 73 > 75 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"50 --> 55",
+			"93",
+			"33",
+			"2",
+			"23",
+			"75",
+			"219",
+			"17"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 56,
@@ -1378,7 +2536,30 @@
 		"rng_start_1": 76,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QQ24 > Q atb > S atb > SS25",
+		"pingval_index": 49,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 720,
+			"quistis": 1720,
+			"fish1": 3200,
+			"fish2": 440
+		},
+		"rng_path_opening": "56 > 62 > 63 > 68",
+		"rng_path_1": "68 > 73 > 74 > 76 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"73",
+			"163",
+			"200",
+			"51 --> 56",
+			"146",
+			"56",
+			"250",
+			"212"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 57,
@@ -1401,7 +2582,30 @@
 		"rng_start_1": 70,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "SQ24 > S atb > Q atb",
+		"pingval_index": 50,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1560,
+			"quistis": 720,
+			"fish1": 0,
+			"fish2": 2560
+		},
+		"rng_path_opening": "57 > 62 > 63 > 68",
+		"rng_path_1": "63 > 68 > 70 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"150",
+			"48",
+			"207",
+			"124",
+			"132",
+			"44",
+			"52 --> 57",
+			"233"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 58,
@@ -1424,7 +2628,19 @@
 		"rng_start_1": 79,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > QS27 > SS18",
+		"pingval_index": 51,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3200,
+			"quistis": 1560,
+			"fish1": 440,
+			"fish2": 0
+		},
+		"rng_path_opening": "58 > 59 > 65 > 70",
+		"rng_path_1": "70 > 77 > 79 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 59,
@@ -1447,7 +2663,30 @@
 		"rng_start_1": 80,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > QS27 > SS26 > S atb",
+		"pingval_index": 52,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3200,
+			"fish1": 2560,
+			"fish2": 2200
+		},
+		"rng_path_opening": "59 > 60 > 65 > 70",
+		"rng_path_1": "70 > 77 > 78 > 80 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"55",
+			"175",
+			"112",
+			"205",
+			"77",
+			"54 --> 59",
+			"73",
+			"114"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 60,
@@ -1470,7 +2709,30 @@
 		"rng_start_1": 76,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Struck First > QS18 > SS24 > S atb > Q atb",
+		"pingval_index": 53,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "61 > 67 > 73 > 74",
+		"rng_path_1": "74 > 76 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"213",
+			"126",
+			"179",
+			"15",
+			"206",
+			"196",
+			"54 --> 55 --> 61",
+			"148"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 61,
@@ -1493,7 +2755,30 @@
 		"rng_start_1": 75,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "SS26 > S atb > QS24 > Q atb",
+		"pingval_index": 54,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2560,
+			"quistis": 440,
+			"fish1": 2200,
+			"fish2": 3400
+		},
+		"rng_path_opening": "61 > 67 > 68 > 73",
+		"rng_path_1": "73 > 75 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"242",
+			"194",
+			"62",
+			"232",
+			"155",
+			"55 --> 56 --> 61",
+			"83",
+			"46"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 62,
@@ -1516,7 +2801,41 @@
 		"rng_start_1": 83,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "SS26 > Q atb > QS24 > S atb",
+		"pingval_index": 55,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2560,
+			"fish1": 1400,
+			"fish2": 3040
+		},
+		"rng_path_opening": "62 > 67 > 68 > 73",
+		"rng_path_1": "73 > 74 > 75 > 80 > 81 > 83 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"185",
+			"47",
+			"100",
+			"18",
+			"57 --> 62",
+			"253",
+			"119",
+			"226"
+		],
+		"rng_slot_chosen": 4,
+		"other_rngs": [
+			"184",
+			"105",
+			"47",
+			"100",
+			"18",
+			"56 --> 57 --> 62",
+			"253",
+			"119",
+			"5"
+		]
 	},
 	{
 		"index": 63,
@@ -1539,7 +2858,19 @@
 		"rng_start_1": 79,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QS25 > S atb > SQ18 > Q atb",
+		"pingval_index": 56,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2200,
+			"quistis": 0,
+			"fish1": 3400,
+			"fish2": 1440
+		},
+		"rng_path_opening": "63 > 68 > 69 > 77",
+		"rng_path_1": "77 > 79 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141"
 	},
 	{
 		"index": 64,
@@ -1562,7 +2893,41 @@
 		"rng_start_1": 80,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QS26 > Q atb > S atb",
+		"pingval_index": 57,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1400,
+			"quistis": 2200,
+			"fish1": 3040,
+			"fish2": 320
+		},
+		"rng_path_opening": "64 > 70 > 71",
+		"rng_path_1": "71 > 77 > 78 > 80 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"32",
+			"85",
+			"36",
+			"59 --> 64",
+			"122",
+			"223",
+			"142",
+			"84"
+		],
+		"rng_slot_chosen": 3,
+		"other_rngs": [
+			"31",
+			"213",
+			"85",
+			"36",
+			"58 --> 59 --> 64",
+			"122",
+			"223",
+			"142",
+			"4"
+		]
 	},
 	{
 		"index": 65,
@@ -1585,7 +2950,19 @@
 		"rng_start_1": 94,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > Q atb > QS17 > SS18 > QS18",
+		"pingval_index": 58,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3400,
+			"quistis": 1400,
+			"fish1": 1440,
+			"fish2": 0
+		},
+		"rng_path_opening": "65 > 66 > 73 > 74 > 75 > 80 > 86",
+		"rng_path_1": "86 > 87 > 92 > 94 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 66,
@@ -1608,7 +2985,30 @@
 		"rng_start_1": 89,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > QS17 > SS18",
+		"pingval_index": 59,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3040,
+			"quistis": 3400,
+			"fish1": 320,
+			"fish2": 40
+		},
+		"rng_path_opening": "66 > 67 > 73 > 74 > 75 > 80",
+		"rng_path_1": "80 > 86 > 87 > 89 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"173",
+			"60 --> 61 --> 66",
+			"252",
+			"136",
+			"225",
+			"198",
+			"147",
+			"254"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 67,
@@ -1631,7 +3031,30 @@
 		"rng_start_1": 89,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > SS24 > QS18",
+		"pingval_index": 60,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1440,
+			"quistis": 3040,
+			"fish1": 0,
+			"fish2": 1520
+		},
+		"rng_path_opening": "67 > 68 > 73 > 74 > 75 > 80",
+		"rng_path_1": "80 > 86 > 87 > 89 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"87",
+			"28",
+			"61 --> 62 --> 67",
+			"214",
+			"173",
+			"178",
+			"169",
+			"221"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 68,
@@ -1654,7 +3077,30 @@
 		"rng_start_1": 90,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > SQ18 > QS17",
+		"pingval_index": 61,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 320,
+			"quistis": 1440,
+			"fish1": 40,
+			"fish2": 600
+		},
+		"rng_path_opening": "68 > 69 > 77 > 82",
+		"rng_path_1": "82 > 87 > 88 > 90 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"206",
+			"165",
+			"104",
+			"62 --> 63 --> 68",
+			"129",
+			"115",
+			"63",
+			"171"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 69,
@@ -1677,7 +3123,30 @@
 		"rng_start_1": 92,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QQ26 > Q atb > S atb > SQ25",
+		"pingval_index": 62,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 320,
+			"fish1": 1520,
+			"fish2": 0
+		},
+		"rng_path_opening": "69 > 77 > 78 > 83",
+		"rng_path_1": "83 > 89 > 90 > 92 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"238",
+			"197",
+			"7",
+			"244",
+			"43",
+			"194",
+			"63 --> 64 --> 69",
+			"232"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 70,
@@ -1700,7 +3169,19 @@
 		"rng_start_1": 85,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Back Attack > QQ36 > SS34 > S atb > Q atb",
+		"pingval_index": 63,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "71 > 77 > 82 > 83",
+		"rng_path_1": "83 > 85 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 71,
@@ -1725,7 +3206,20 @@
 		"rng_start_2": 145,
 		"rng_end_2": 177,
 		"rng_start_3": 145,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "SQ18 > S atb > Q atb > QQ25 > SQ17",
+		"pingval_index": 64,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1520,
+			"quistis": 40,
+			"fish1": 0,
+			"fish2": 3520
+		},
+		"rng_path_opening": "71 > 77 > 78 > 83 > 89",
+		"rng_path_1": "89 > 94 > 99 > 104 > 106 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 145 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 145 > 167 > 171"
 	},
 	{
 		"index": 72,
@@ -1748,7 +3242,30 @@
 		"rng_start_1": 88,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Back Attack > S atb > Q atb > QS36",
+		"pingval_index": 65,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "73 > 74 > 75 > 76 > 81",
+		"rng_path_1": "81 > 86 > 88 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"139",
+			"86",
+			"160",
+			"80",
+			"58",
+			"103",
+			"38",
+			"67 --> 73"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 73,
@@ -1771,7 +3288,41 @@
 		"rng_start_1": 95,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > QS18 >  SS18",
+		"pingval_index": 66,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 600,
+			"fish1": 3520,
+			"fish2": 2720
+		},
+		"rng_path_opening": "73 > 74 > 75 > 76 > 81 > 86",
+		"rng_path_1": "86 > 87 > 92 > 93 > 95 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"67 --> 68 --> 73",
+			"89",
+			"69",
+			"247",
+			"110",
+			"70",
+			"170",
+			"10"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"91",
+			"178",
+			"169",
+			"221",
+			"87",
+			"68 --> 73",
+			"149",
+			"12",
+			"5"
+		]
 	},
 	{
 		"index": 74,
@@ -1794,7 +3345,30 @@
 		"rng_start_1": 89,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Back Attack > QS36 > SS18 > S atb > Q atb",
+		"pingval_index": 67,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "75 > 80 > 86 > 87",
+		"rng_path_1": "87 > 89 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"40",
+			"27",
+			"192",
+			"11",
+			"208",
+			"69 --> 75",
+			"216",
+			"154"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 75,
@@ -1817,7 +3391,30 @@
 		"rng_start_1": 89,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Struck First > QS18 > SS26 > S atb > Q atb",
+		"pingval_index": 68,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "76 > 81 > 86 > 87",
+		"rng_path_1": "87 > 89 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"0",
+			"138",
+			"69 --> 70 --> 76",
+			"158",
+			"5",
+			"255",
+			"92",
+			"199"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 76,
@@ -1840,7 +3437,41 @@
 		"rng_start_1": 95,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Q atb > S atb > SS25 > QS16",
+		"pingval_index": 69,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2000,
+			"quistis": 3520,
+			"fish1": 1640,
+			"fish2": 2400
+		},
+		"rng_path_opening": "76 > 77 > 82 > 87",
+		"rng_path_1": "87 > 92 > 93 > 95 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"70 --> 71 --> 76",
+			"110",
+			"70",
+			"170",
+			"10",
+			"163",
+			"200",
+			"49"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"65",
+			"151",
+			"89",
+			"70 --> 71 --> 76",
+			"247",
+			"110",
+			"70",
+			"170",
+			"3"
+		]
 	},
 	{
 		"index": 77,
@@ -1863,7 +3494,19 @@
 		"rng_start_1": 91,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "QS25 > S atb > SQ17 > Q atb",
+		"pingval_index": 70,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2720,
+			"quistis": 2000,
+			"fish1": 3240,
+			"fish2": 2920
+		},
+		"rng_path_opening": "77 > 82 > 83 > 89",
+		"rng_path_1": "89 > 91 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141"
 	},
 	{
 		"index": 78,
@@ -1886,7 +3529,30 @@
 		"rng_start_1": 89,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Struck First > SS26 > S atb > Q atb",
+		"pingval_index": 71,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "79 > 80 > 86 > 87",
+		"rng_path_1": "87 > 89 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_slots": [
+			"45",
+			"216",
+			"154",
+			"73 --> 79",
+			"93",
+			"33",
+			"2",
+			"23"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 79,
@@ -1911,7 +3577,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > SS26 > Q atb > SQ27",
+		"pingval_index": 72,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3240,
+			"quistis": 1640,
+			"fish1": 2920,
+			"fish2": 3160
+		},
+		"rng_path_opening": "79 > 80 > 86 > 87 > 92",
+		"rng_path_1": "92 > 97 > 102 > 103 > 108 > 110 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 80,
@@ -1936,7 +3615,20 @@
 		"rng_start_2": 145,
 		"rng_end_2": 177,
 		"rng_start_3": 145,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > QS26 > QQ27",
+		"pingval_index": 73,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2400,
+			"quistis": 3240,
+			"fish1": 1000,
+			"fish2": 0
+		},
+		"rng_path_opening": "80 > 81 > 86 > 87 > 92",
+		"rng_path_1": "92 > 97 > 102 > 103 > 108 > 109 > 111 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 145 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 145 > 167 > 171"
 	},
 	{
 		"index": 81,
@@ -1959,7 +3651,30 @@
 		"rng_start_1": 94,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > QS24 > Q atb",
+		"pingval_index": 74,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2920,
+			"quistis": 2400,
+			"fish1": 3160,
+			"fish2": 1040
+		},
+		"rng_path_opening": "81 > 82 > 87 > 92",
+		"rng_path_1": "87 > 92 > 94 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"131",
+			"133",
+			"76",
+			"79",
+			"210",
+			"191",
+			"75 --> 76 --> 81",
+			"32"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 82,
@@ -1984,7 +3699,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > SQ17 > QS24",
+		"pingval_index": 75,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1000,
+			"quistis": 2920,
+			"fish1": 0,
+			"fish2": 2080
+		},
+		"rng_path_opening": "82 > 83 > 89 > 94",
+		"rng_path_1": "94 > 99 > 104 > 109 > 110 > 112 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"52",
+			"76 --> 77 --> 82",
+			"219",
+			"17",
+			"175",
+			"112",
+			"205",
+			"77"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 83,
@@ -2009,7 +3748,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > QQ17 > SS16",
+		"pingval_index": 76,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3160,
+			"quistis": 1000,
+			"fish1": 1040,
+			"fish2": 440
+		},
+		"rng_path_opening": "83 > 84 > 89 > 94",
+		"rng_path_1": "94 > 99 > 104 > 109 > 111 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 84,
@@ -2034,7 +3786,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > QQ19",
+		"pingval_index": 77,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3160,
+			"fish1": 2080,
+			"fish2": 640
+		},
+		"rng_path_opening": "84 > 85 > 86 > 87 > 92",
+		"rng_path_1": "92 > 97 > 102 > 103 > 108 > 109 > 111 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"58",
+			"79 --> 84",
+			"52",
+			"73",
+			"114",
+			"145",
+			"45",
+			"98"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 85,
@@ -2057,7 +3833,19 @@
 		"rng_start_1": 95,
 		"rng_end_1": 96,
 		"rng_start_2": 110,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "Struck First > SQ19 > S atb > Q atb",
+		"pingval_index": 78,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "86 > 87 > 92 > 93",
+		"rng_path_1": "93 > 95 > 96 > 100",
+		"rng_path_2": "100 > 101 > 102 > 103 > 108 > 110 > 137 > 141"
 	},
 	{
 		"index": 86,
@@ -2080,7 +3868,30 @@
 		"rng_start_1": 94,
 		"rng_end_1": 96,
 		"rng_start_2": 108,
-		"rng_end_2": 137
+		"rng_end_2": 137,
+		"actions": "S atb > SQ27 > Q atb",
+		"pingval_index": 79,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2080,
+			"quistis": 1040,
+			"fish1": 640,
+			"fish2": 2360
+		},
+		"rng_path_opening": "86 > 87 > 92",
+		"rng_path_1": "92 > 94 > 96 > 100",
+		"rng_path_2": "100 > 101 > 106 > 108 > 137 > 141",
+		"rng_slots": [
+			"127",
+			"162",
+			"117",
+			"215",
+			"153",
+			"133",
+			"76",
+			"81 --> 86"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 87,
@@ -2105,7 +3916,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > QS16",
+		"pingval_index": 80,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 440,
+			"quistis": 2080,
+			"fish1": 280,
+			"fish2": 2120
+		},
+		"rng_path_opening": "87 > 88 > 89 > 94",
+		"rng_path_1": "94 > 99 > 104 > 109 > 110 > 112 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"136",
+			"74",
+			"32",
+			"8",
+			"86",
+			"160",
+			"81 --> 82 --> 87",
+			"58"
+		],
+		"rng_slot_chosen": 6,
+		"other_rngs": [
+			"135",
+			"191",
+			"74",
+			"32",
+			"8",
+			"86",
+			"160",
+			"81 --> 82 --> 87",
+			"7"
+		]
 	},
 	{
 		"index": 88,
@@ -2130,7 +3976,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > SS25",
+		"pingval_index": 81,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 640,
+			"quistis": 440,
+			"fish1": 2360,
+			"fish2": 1280
+		},
+		"rng_path_opening": "88 > 89 > 90 > 95",
+		"rng_path_1": "95 > 101 > 106 > 108 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"82 --> 83 --> 88",
+			"239",
+			"176",
+			"201",
+			"21",
+			"116",
+			"137",
+			"1"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"118",
+			"82 --> 83 --> 88",
+			"239",
+			"176",
+			"201",
+			"21",
+			"116",
+			"137",
+			"1"
+		]
 	},
 	{
 		"index": 89,
@@ -2155,7 +4036,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "QS24 > Q atb > S atb",
+		"pingval_index": 82,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 280,
+			"quistis": 640,
+			"fish1": 2120,
+			"fish2": 0
+		},
+		"rng_path_opening": "89 > 94 > 95",
+		"rng_path_1": "95 > 101 > 106 > 107 > 109 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"247",
+			"83",
+			"46",
+			"141",
+			"13",
+			"83 --> 84 --> 89",
+			"16",
+			"102"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"246",
+			"54",
+			"83",
+			"46",
+			"141",
+			"13",
+			"83 --> 84 --> 89",
+			"16",
+			"6"
+		]
 	},
 	{
 		"index": 90,
@@ -2180,7 +4096,20 @@
 		"rng_start_2": 145,
 		"rng_end_2": 177,
 		"rng_start_3": 145,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > QQ27 > SS26 > SS26",
+		"pingval_index": 83,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2360,
+			"quistis": 280,
+			"fish1": 1280,
+			"fish2": 0
+		},
+		"rng_path_opening": "90 > 91 > 97 > 102 > 103 > 108",
+		"rng_path_1": "108 > 113 > 115 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 145 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 145 > 167 > 171"
 	},
 	{
 		"index": 91,
@@ -2205,7 +4134,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "SQ19 > Q atb > S atb",
+		"pingval_index": 84,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2120,
+			"quistis": 2360,
+			"fish1": 0,
+			"fish2": 3480
+		},
+		"rng_path_opening": "91 > 97 > 98",
+		"rng_path_1": "98 > 104 > 109 > 110 > 112 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"36",
+			"223",
+			"142",
+			"85 --> 86 --> 91",
+			"108",
+			"27",
+			"192",
+			"11"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 92,
@@ -2230,7 +4183,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "[S atb 33%] Q atb > S atb > QS26 > SQ27",
+		"pingval_index": 85,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1280,
+			"quistis": 2120,
+			"fish1": 0,
+			"fish2": 120
+		},
+		"rng_path_opening": "92 > 93 > 94 > 99 > 104 > 109",
+		"rng_path_1": "104 > 109 > 110 > 112 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 93,
@@ -2255,7 +4221,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > SS26 > QQ17",
+		"pingval_index": 86,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1280,
+			"fish1": 3480,
+			"fish2": 0
+		},
+		"rng_path_opening": "93 > 94 > 95 > 101 > 106",
+		"rng_path_1": "106 > 111 > 112 > 114 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 94,
@@ -2280,7 +4259,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Back Attack > QS52 > SQ50 > S atb > Q atb",
+		"pingval_index": 87,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "95 > 101 > 106 > 107",
+		"rng_path_1": "107 > 109 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 95,
@@ -2305,7 +4297,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > SS18 > Q atb > QQ25",
+		"pingval_index": 88,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3480,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 2760
+		},
+		"rng_path_opening": "95 > 96 > 101 > 106",
+		"rng_path_1": "106 > 111 > 113 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 96,
@@ -2330,7 +4335,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > QS26 > QS26",
+		"pingval_index": 89,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 120,
+			"quistis": 3480,
+			"fish1": 1040,
+			"fish2": 400
+		},
+		"rng_path_opening": "96 > 97 > 102 > 103 > 108",
+		"rng_path_1": "108 > 113 > 114 > 116 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"61",
+			"114",
+			"145",
+			"45",
+			"98",
+			"151",
+			"90 --> 91 --> 96",
+			"69"
+		],
+		"rng_slot_chosen": 6,
+		"other_rngs": [
+			"60",
+			"73",
+			"114",
+			"145",
+			"45",
+			"98",
+			"151",
+			"90 --> 91 --> 96",
+			"7"
+		]
 	},
 	{
 		"index": 97,
@@ -2355,7 +4395,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "QS18 > Q atb > S atb > QQ18",
+		"pingval_index": 90,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 120,
+			"fish1": 2760,
+			"fish2": 2280
+		},
+		"rng_path_opening": "97 > 102 > 103 > 104 > 109",
+		"rng_path_1": "109 > 110 > 116 > 117 > 119 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"116",
+			"91 --> 92 --> 97",
+			"94",
+			"81",
+			"239",
+			"176",
+			"201",
+			"21"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 98,
@@ -2380,7 +4444,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > QQ27 > SQ27",
+		"pingval_index": 91,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1040,
+			"quistis": 0,
+			"fish1": 400,
+			"fish2": 0
+		},
+		"rng_path_opening": "98 > 99 > 104 > 109",
+		"rng_path_1": "109 > 110 > 116 > 118 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"104",
+			"92 --> 93 --> 98",
+			"131",
+			"40",
+			"118",
+			"242",
+			"24",
+			"218"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"99",
+			"37",
+			"31",
+			"188",
+			"231",
+			"172",
+			"92 --> 93 --> 98",
+			"131",
+			"6"
+		]
 	},
 	{
 		"index": 99,
@@ -2405,7 +4504,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > SQ25 > QQ17",
+		"pingval_index": 92,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2760,
+			"quistis": 1040,
+			"fish1": 2280,
+			"fish2": 240
+		},
+		"rng_path_opening": "99 > 100 > 101 > 106 > 111",
+		"rng_path_1": "111 > 116 > 118 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 100,
@@ -2430,7 +4542,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Struck First > QQ25 > SQ17 > S atb > Q atb",
+		"pingval_index": 93,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "101 > 106 > 111 > 112",
+		"rng_path_1": "112 > 114 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 101,
@@ -2455,7 +4580,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "SQ17 > S atb > Q atb > SQ17",
+		"pingval_index": 94,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2280,
+			"quistis": 400,
+			"fish1": 240,
+			"fish2": 3200
+		},
+		"rng_path_opening": "101 > 106 > 107 > 108 > 113",
+		"rng_path_1": "113 > 114 > 120 > 122 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"111",
+			"135",
+			"161",
+			"97",
+			"111",
+			"190",
+			"90",
+			"96 --> 101"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 102,
@@ -2480,7 +4629,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Back Attack > QS36 > SQ34 > S atb > Q atb",
+		"pingval_index": 95,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "103 > 108 > 113 > 114",
+		"rng_path_1": "114 > 116 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"158",
+			"22",
+			"130",
+			"120",
+			"164",
+			"128",
+			"101",
+			"96 --> 97 --> 103"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 103,
@@ -2505,7 +4678,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "QS18 > SQ17 > S atb > Q atb",
+		"pingval_index": 96,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 240,
+			"quistis": 0,
+			"fish1": 3200,
+			"fish2": 2240
+		},
+		"rng_path_opening": "103 > 108 > 113 > 114",
+		"rng_path_1": "114 > 116 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"201",
+			"97 --> 98 --> 103",
+			"235",
+			"41",
+			"227",
+			"144",
+			"165",
+			"104"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 104,
@@ -2530,7 +4727,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > SQ17 > QQ17",
+		"pingval_index": 97,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3360,
+			"quistis": 240,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "104 > 105 > 106 > 111 > 116",
+		"rng_path_1": "116 > 117 > 122 > 124 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"113",
+			"98 --> 99 --> 104",
+			"111",
+			"190",
+			"90",
+			"94",
+			"81",
+			"239"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 105,
@@ -2555,7 +4776,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > QQ17 > SQ24",
+		"pingval_index": 98,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3200,
+			"quistis": 3360,
+			"fish1": 2240,
+			"fish2": 0
+		},
+		"rng_path_opening": "105 > 106 > 111 > 116",
+		"rng_path_1": "116 > 117 > 122 > 123 > 125 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"100 --> 105",
+			"121",
+			"37",
+			"31",
+			"188",
+			"231",
+			"172",
+			"91"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"63",
+			"45",
+			"99 --> 100 --> 105",
+			"151",
+			"89",
+			"69",
+			"247",
+			"110",
+			"2"
+		]
 	},
 	{
 		"index": 106,
@@ -2580,7 +4836,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > QQ17 > QQ18",
+		"pingval_index": 99,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3200,
+			"fish1": 0,
+			"fish2": 2520
+		},
+		"rng_path_opening": "106 > 107 > 108 > 113 > 114 > 120",
+		"rng_path_1": "120 > 125 > 126 > 128 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"9",
+			"100 --> 101 --> 106",
+			"6",
+			"240",
+			"35",
+			"248",
+			"229",
+			"168"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 107,
@@ -2605,7 +4885,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > Q atb > SQ24 > SQ26",
+		"pingval_index": 100,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2240,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 3080
+		},
+		"rng_path_opening": "107 > 108 > 109 > 110 > 116 > 117 > 122",
+		"rng_path_1": "122 > 127 > 129 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 108,
@@ -2630,7 +4923,42 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > SQ24 > SQ26",
+		"pingval_index": 101,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2240,
+			"fish1": 2520,
+			"fish2": 1120
+		},
+		"rng_path_opening": "108 > 109 > 110 > 116 > 117 > 122",
+		"rng_path_1": "122 > 127 > 128 > 130 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"103 --> 108",
+			"188",
+			"231",
+			"172",
+			"91",
+			"131",
+			"40",
+			"118"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"161",
+			"164",
+			"128",
+			"102 --> 103 --> 108",
+			"95",
+			"14",
+			"39",
+			"185",
+			"3"
+		]
 	},
 	{
 		"index": 109,
@@ -2655,7 +4983,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "SQ17 > S atb > Q atb > QQ26",
+		"pingval_index": 102,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 3080,
+			"fish2": 2240
+		},
+		"rng_path_opening": "109 > 110 > 116 > 117 > 122",
+		"rng_path_1": "122 > 127 > 129 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 110,
@@ -2680,7 +5021,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > SQ17 > Q atb > SQ18",
+		"pingval_index": 103,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2520,
+			"quistis": 0,
+			"fish1": 1120,
+			"fish2": 2400
+		},
+		"rng_path_opening": "110 > 111 > 116 > 117 > 122",
+		"rng_path_1": "122 > 127 > 129 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"141",
+			"80",
+			"58",
+			"104 --> 105 --> 110",
+			"38",
+			"65",
+			"51",
+			"183"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 111,
@@ -2705,7 +5070,20 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Back Attack > S atb > Q atb > QQ36",
+		"pingval_index": 104,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "112 > 113 > 114 > 115 > 120",
+		"rng_path_1": "120 > 125 > 127 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171"
 	},
 	{
 		"index": 112,
@@ -2728,7 +5106,19 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > QQ18 > S atb > SQ25",
+		"pingval_index": 105,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1120,
+			"quistis": 3080,
+			"fish1": 2400,
+			"fish2": 3080
+		},
+		"rng_path_opening": "112 > 113 > 114 > 120 > 125",
+		"rng_path_1": "125 > 126 > 135 > 141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 113,
@@ -2751,7 +5141,30 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QQ18 > SQ25 > SS24",
+		"pingval_index": 106,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2240,
+			"quistis": 1120,
+			"fish1": 1880,
+			"fish2": 560
+		},
+		"rng_path_opening": "113 > 114 > 120 > 125 > 126 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"2",
+			"158",
+			"5",
+			"255",
+			"92",
+			"199",
+			"107 --> 108 --> 113",
+			"202"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 114,
@@ -2774,7 +5187,41 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "QQ26 > S atb > Q atb > QS27",
+		"pingval_index": 107,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2400,
+			"quistis": 2240,
+			"fish1": 3080,
+			"fish2": 1560
+		},
+		"rng_path_opening": "114 > 120 > 121 > 122 > 127",
+		"rng_path_1": "127 > 135 > 141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"84",
+			"108 --> 109 --> 114",
+			"187",
+			"241",
+			"28",
+			"60",
+			"214",
+			"173"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"83",
+			"222",
+			"108 --> 109 --> 114",
+			"187",
+			"241",
+			"28",
+			"60",
+			"214",
+			"2"
+		]
 	},
 	{
 		"index": 115,
@@ -2799,7 +5246,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "Q atb > S atb > SQ26",
+		"pingval_index": 108,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1880,
+			"quistis": 2400,
+			"fish1": 560,
+			"fish2": 0
+		},
+		"rng_path_opening": "115 > 116 > 117 > 122 > 127",
+		"rng_path_1": "122 > 127 > 128 > 130 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"38",
+			"84",
+			"109 --> 110 --> 115",
+			"27",
+			"192",
+			"11",
+			"208",
+			"67"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 116,
@@ -2824,7 +5295,31 @@
 		"rng_start_2": 150,
 		"rng_end_2": 177,
 		"rng_start_3": 150,
-		"rng_end_3": 167
+		"rng_end_3": 167,
+		"actions": "S atb > SQ26 > Q atb",
+		"pingval_index": 109,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3080,
+			"quistis": 1880,
+			"fish1": 1560,
+			"fish2": 3280
+		},
+		"rng_path_opening": "116 > 117 > 122 > 127",
+		"rng_path_1": "122 > 127 > 129 > 137 > 141",
+		"rng_path_2": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_3": "141 > 142 > 143 > 148 > 150 > 167 > 171",
+		"rng_slots": [
+			"26",
+			"110 --> 111 --> 116",
+			"125",
+			"238",
+			"157",
+			"88",
+			"213",
+			"85"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 117,
@@ -2847,7 +5342,30 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > QQ25 > QS24",
+		"pingval_index": 110,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 560,
+			"quistis": 3080,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "117 > 118 > 119 > 120 > 125 > 126 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"68",
+			"247",
+			"111 --> 112 --> 117",
+			"70",
+			"170",
+			"10",
+			"163",
+			"200"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 118,
@@ -2870,7 +5388,30 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SQ25 > SS24",
+		"pingval_index": 111,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1560,
+			"quistis": 560,
+			"fish1": 3280,
+			"fish2": 1080
+		},
+		"rng_path_opening": "118 > 119 > 120 > 125 > 126 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"109",
+			"24",
+			"218",
+			"135",
+			"161",
+			"97",
+			"112 --> 113 --> 118",
+			"190"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 119,
@@ -2893,7 +5434,30 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > SQ25 > S atb > SS24",
+		"pingval_index": 112,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1560,
+			"fish1": 0,
+			"fish2": 1880
+		},
+		"rng_path_opening": "119 > 120 > 125 > 126 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"113 --> 114 --> 119",
+			"161",
+			"97",
+			"111",
+			"190",
+			"90",
+			"94",
+			"81"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 120,
@@ -2916,7 +5480,19 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SS27 > QS24",
+		"pingval_index": 113,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3280,
+			"quistis": 0,
+			"fish1": 1080,
+			"fish2": 0
+		},
+		"rng_path_opening": "120 > 121 > 122 > 127 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 121,
@@ -2939,7 +5515,19 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > SS18 > QS24 > S atb",
+		"pingval_index": 114,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3280,
+			"fish1": 1880,
+			"fish2": 3320
+		},
+		"rng_path_opening": "121 > 122 > 127 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 122,
@@ -2962,7 +5550,19 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "SS27 > S atb > Q atb > QS24",
+		"pingval_index": 115,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1080,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 2120
+		},
+		"rng_path_opening": "122 > 127 > 128 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 123,
@@ -2985,7 +5585,19 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "QS17 > S atb > Q atb > SS24",
+		"pingval_index": 116,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1880,
+			"quistis": 1080,
+			"fish1": 3320,
+			"fish2": 0
+		},
+		"rng_path_opening": "123 > 128 > 129 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 124,
@@ -3008,7 +5620,19 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > SS24 > QQ26",
+		"pingval_index": 117,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1880,
+			"fish1": 2120,
+			"fish2": 0
+		},
+		"rng_path_opening": "124 > 125 > 126 > 135 > 141",
+		"rng_path_1": "141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 125,
@@ -3031,7 +5655,19 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > SS24 > Q atb > QQ26",
+		"pingval_index": 118,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3320,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 1680
+		},
+		"rng_path_opening": "125 > 126 > 135 > 141",
+		"rng_path_1": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 126,
@@ -3054,7 +5690,19 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > SS17",
+		"pingval_index": 119,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2120,
+			"quistis": 3320,
+			"fish1": 0,
+			"fish2": 1800
+		},
+		"rng_path_opening": "126 > 127 > 135",
+		"rng_path_1": "135 > 141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 127,
@@ -3077,7 +5725,30 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > SS24 > QQ26 > S atb",
+		"pingval_index": 120,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2120,
+			"fish1": 1680,
+			"fish2": 1920
+		},
+		"rng_path_opening": "127 > 128 > 135 > 141",
+		"rng_path_1": "141 > 142 > 143 > 148 > 149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"160",
+			"122 --> 127",
+			"164",
+			"128",
+			"101",
+			"95",
+			"14",
+			"39"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 128,
@@ -3100,7 +5771,41 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "QS17 > S atb > Q atb > SQ18",
+		"pingval_index": 121,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 1800,
+			"fish2": 1160
+		},
+		"rng_path_opening": "128 > 135 > 136 > 141",
+		"rng_path_1": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"96",
+			"149",
+			"12",
+			"122 --> 123 --> 128",
+			"37",
+			"31",
+			"188",
+			"231"
+		],
+		"rng_slot_chosen": 3,
+		"other_rngs": [
+			"95",
+			"66",
+			"149",
+			"12",
+			"122 --> 123 --> 128",
+			"37",
+			"31",
+			"188",
+			"4"
+		]
 	},
 	{
 		"index": 129,
@@ -3123,7 +5828,19 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > QS24 > SQ26 > Q atb",
+		"pingval_index": 122,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1680,
+			"quistis": 0,
+			"fish1": 1920,
+			"fish2": 1600
+		},
+		"rng_path_opening": "129 > 130 > 135 > 141",
+		"rng_path_1": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 130,
@@ -3146,7 +5863,19 @@
 		"rng_start_1": 155,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QS19 > QQ16",
+		"pingval_index": 123,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1800,
+			"quistis": 1680,
+			"fish1": 1160,
+			"fish2": 0
+		},
+		"rng_path_opening": "130 > 131 > 137 > 138 > 139 > 140 > 145",
+		"rng_path_1": "145 > 153 > 155 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 131,
@@ -3169,7 +5898,30 @@
 		"rng_start_1": 163,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QS27 > QQ24 > SS19",
+		"pingval_index": 124,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1920,
+			"quistis": 1800,
+			"fish1": 1600,
+			"fish2": 0
+		},
+		"rng_path_opening": "131 > 132 > 137 > 138 > 139 > 140 > 145 > 153",
+		"rng_path_1": "153 > 161 > 163 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"151",
+			"207",
+			"125 --> 126 --> 131",
+			"132",
+			"44",
+			"50",
+			"233",
+			"29"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 132,
@@ -3192,7 +5944,30 @@
 		"rng_start_1": 156,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > SS18 > QQ16",
+		"pingval_index": 125,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1160,
+			"quistis": 1920,
+			"fish1": 0,
+			"fish2": 2080
+		},
+		"rng_path_opening": "132 > 133 > 138 > 139 > 140 > 145",
+		"rng_path_1": "145 > 153 > 154 > 156 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"23",
+			"220",
+			"9",
+			"34",
+			"109",
+			"127 --> 132",
+			"238",
+			"157"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 133,
@@ -3215,7 +5990,41 @@
 		"rng_start_1": 163,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QQ18 > SQ17 > QS19",
+		"pingval_index": 126,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1600,
+			"quistis": 1160,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "133 > 134 > 141 > 142 > 143 > 148 > 153",
+		"rng_path_1": "153 > 161 > 163 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"208",
+			"61",
+			"129",
+			"115",
+			"63",
+			"171",
+			"128 --> 133",
+			"179"
+		],
+		"rng_slot_chosen": 6,
+		"other_rngs": [
+			"207",
+			"104",
+			"61",
+			"129",
+			"115",
+			"63",
+			"171",
+			"127 --> 128 --> 133",
+			"7"
+		]
 	},
 	{
 		"index": 134,
@@ -3238,7 +6047,19 @@
 		"rng_start_1": 156,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > QQ18 > S atb > SQ17",
+		"pingval_index": 127,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1600,
+			"fish1": 2080,
+			"fish2": 1840
+		},
+		"rng_path_opening": "134 > 135 > 141 > 142 > 143 > 148",
+		"rng_path_1": "148 > 153 > 154 > 156 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 135,
@@ -3261,7 +6082,41 @@
 		"rng_start_1": 150,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SQ18",
+		"pingval_index": 128,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 960
+		},
+		"rng_path_opening": "135 > 136 > 141",
+		"rng_path_1": "141 > 142 > 143 > 148 > 150 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"157",
+			"29",
+			"22",
+			"130",
+			"120",
+			"164",
+			"129 --> 130 --> 135",
+			"101"
+		],
+		"rng_slot_chosen": 6,
+		"other_rngs": [
+			"156",
+			"233",
+			"29",
+			"22",
+			"130",
+			"120",
+			"164",
+			"130 --> 135",
+			"7"
+		]
 	},
 	{
 		"index": 136,
@@ -3284,7 +6139,30 @@
 		"rng_start_1": 155,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QQ16",
+		"pingval_index": 129,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2080,
+			"quistis": 0,
+			"fish1": 1840,
+			"fish2": 2760
+		},
+		"rng_path_opening": "136 > 137 > 138 > 139 > 140 > 145",
+		"rng_path_1": "145 > 153 > 155 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"203",
+			"41",
+			"227",
+			"144",
+			"165",
+			"104",
+			"61",
+			"130 --> 131 --> 136"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 137,
@@ -3307,7 +6185,41 @@
 		"rng_start_1": 156,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > QQ16",
+		"pingval_index": 130,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2080,
+			"fish1": 960,
+			"fish2": 160
+		},
+		"rng_path_opening": "137 > 138 > 139 > 140 > 145",
+		"rng_path_1": "145 > 153 > 154 > 156 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"132 --> 137",
+			"153",
+			"133",
+			"76",
+			"79",
+			"210",
+			"191",
+			"74"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"159",
+			"131 --> 132 --> 137",
+			"120",
+			"164",
+			"128",
+			"101",
+			"95",
+			"14",
+			"1"
+		]
 	},
 	{
 		"index": 138,
@@ -3330,7 +6242,30 @@
 		"rng_start_1": 155,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SQ16",
+		"pingval_index": 131,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1840,
+			"quistis": 0,
+			"fish1": 2760,
+			"fish2": 1240
+		},
+		"rng_path_opening": "138 > 139 > 140 > 145",
+		"rng_path_1": "145 > 153 > 155 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"105",
+			"132 --> 133 --> 138",
+			"40",
+			"118",
+			"242",
+			"24",
+			"218",
+			"135"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 139,
@@ -3353,7 +6288,41 @@
 		"rng_start_1": 164,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > SQ24 > QS27",
+		"pingval_index": 132,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 960,
+			"quistis": 1840,
+			"fish1": 160,
+			"fish2": 680
+		},
+		"rng_path_opening": "139 > 140 > 145 > 153",
+		"rng_path_1": "153 > 161 > 162 > 164 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"134 --> 139",
+			"76",
+			"79",
+			"210",
+			"191",
+			"74",
+			"32",
+			"8"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"149",
+			"251",
+			"48",
+			"207",
+			"124",
+			"133 --> 134 --> 139",
+			"44",
+			"50",
+			"5"
+		]
 	},
 	{
 		"index": 140,
@@ -3376,7 +6345,30 @@
 		"rng_start_1": 163,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QQ17 > SS27",
+		"pingval_index": 133,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2760,
+			"quistis": 960,
+			"fish1": 1240,
+			"fish2": 840
+		},
+		"rng_path_opening": "140 > 141 > 142 > 143 > 148 > 153",
+		"rng_path_1": "153 > 161 > 163 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"125",
+			"189",
+			"209",
+			"162",
+			"117",
+			"215",
+			"153",
+			"135 --> 140"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 141,
@@ -3399,7 +6391,19 @@
 		"rng_start_1": 151,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Struck First > SQ24 > S atb > Q atb",
+		"pingval_index": 134,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "142 > 143 > 148 > 149",
+		"rng_path_1": "149 > 151 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 142,
@@ -3422,7 +6426,19 @@
 		"rng_start_1": 169,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SS19 > QQ27",
+		"pingval_index": 135,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1240,
+			"quistis": 160,
+			"fish1": 840,
+			"fish2": 3560
+		},
+		"rng_path_opening": "142 > 143 > 144 > 145 > 153 > 161",
+		"rng_path_1": "161 > 167 > 169 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 143,
@@ -3445,7 +6461,19 @@
 		"rng_start_1": 164,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > S atb > SS27",
+		"pingval_index": 136,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 680,
+			"quistis": 1240,
+			"fish1": 960,
+			"fish2": 560
+		},
+		"rng_path_opening": "143 > 144 > 145 > 153",
+		"rng_path_1": "153 > 161 > 162 > 164 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 144,
@@ -3468,7 +6496,30 @@
 		"rng_start_1": 169,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SS19 > QQ18",
+		"pingval_index": 137,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 840,
+			"quistis": 680,
+			"fish1": 3560,
+			"fish2": 1800
+		},
+		"rng_path_opening": "144 > 145 > 146 > 153 > 161",
+		"rng_path_1": "161 > 167 > 169 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"120",
+			"176",
+			"201",
+			"21",
+			"116",
+			"139 --> 139 --> 144",
+			"189",
+			"209"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 145,
@@ -3491,7 +6542,41 @@
 		"rng_start_1": 169,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "SS 27 > S atb > Q atb > QQ27",
+		"pingval_index": 138,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 960,
+			"quistis": 840,
+			"fish1": 560,
+			"fish2": 3600
+		},
+		"rng_path_opening": "145 > 153 > 154 > 161",
+		"rng_path_1": "161 > 167 > 169 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"255",
+			"237",
+			"139 --> 140 --> 145",
+			"68",
+			"158",
+			"5",
+			"255",
+			"92"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"253",
+			"102",
+			"30",
+			"237",
+			"140 --> 145",
+			"68",
+			"158",
+			"5",
+			"4"
+		]
 	},
 	{
 		"index": 146,
@@ -3514,7 +6599,30 @@
 		"rng_start_1": 169,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > QS19 > SQ18",
+		"pingval_index": 139,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3560,
+			"quistis": 960,
+			"fish1": 1800,
+			"fish2": 0
+		},
+		"rng_path_opening": "146 > 147 > 153 > 161",
+		"rng_path_1": "161 > 167 > 169 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"179",
+			"254",
+			"140 --> 141 --> 146",
+			"217",
+			"184",
+			"19",
+			"105",
+			"47"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 147,
@@ -3537,7 +6645,30 @@
 		"rng_start_1": 170,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > QS27 > S atb > SQ18",
+		"pingval_index": 140,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 560,
+			"quistis": 3560,
+			"fish1": 3600,
+			"fish2": 400
+		},
+		"rng_path_opening": "147 > 148 > 153 > 161",
+		"rng_path_1": "161 > 167 > 168 > 170 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"194",
+			"224",
+			"26",
+			"141 --> 142 --> 147",
+			"143",
+			"180",
+			"204",
+			"249"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 148,
@@ -3560,7 +6691,30 @@
 		"rng_start_1": 164,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Struck First > QS18 > SQ18 > S atb > Q atb",
+		"pingval_index": 141,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "149 > 154 > 161 > 162",
+		"rng_path_1": "162 > 164 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"248",
+			"46",
+			"142 --> 143 --> 149",
+			"13",
+			"82",
+			"16",
+			"102",
+			"30"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 149,
@@ -3583,7 +6737,30 @@
 		"rng_start_1": 169,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > SQ17 > Q atb > QQ18",
+		"pingval_index": 142,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3600,
+			"quistis": 1800,
+			"fish1": 400,
+			"fish2": 2840
+		},
+		"rng_path_opening": "149 > 150 > 155 > 161",
+		"rng_path_1": "161 > 167 > 169 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"143 --> 144 --> 149",
+			"58",
+			"103",
+			"38",
+			"65",
+			"51",
+			"183",
+			"186"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 150,
@@ -3606,7 +6783,19 @@
 		"rng_start_1": 184,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > SQ27 > QQ17",
+		"pingval_index": 143,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3600,
+			"fish1": 640,
+			"fish2": 0
+		},
+		"rng_path_opening": "150 > 151 > 152 > 161 > 167",
+		"rng_path_1": "167 > 168 > 169 > 170 > 175 > 176 > 181 > 182 > 184 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232"
 	},
 	{
 		"index": 151,
@@ -3629,7 +6818,19 @@
 		"rng_start_1": 169,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "S atb > Q atb > SQ27",
+		"pingval_index": 144,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 400,
+			"quistis": 0,
+			"fish1": 2840,
+			"fish2": 0
+		},
+		"rng_path_opening": "151 > 152 > 153 > 161 > 167",
+		"rng_path_1": "161 > 167 > 169 > 177 > 181",
+		"rng_path_2": "181 > 186 > 187 > 189 > 216 > 220"
 	},
 	{
 		"index": 152,
@@ -3652,7 +6853,19 @@
 		"rng_start_1": 183,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > Q atb > QQ27 > SQ17",
+		"pingval_index": 145,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 640,
+			"quistis": 400,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "152 > 153 > 161 > 167",
+		"rng_path_1": "167 > 168 > 169 > 170 > 175 > 176 > 181 > 183 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 153,
@@ -3675,7 +6888,30 @@
 		"rng_start_1": 183,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "SQ18 > S atb > Q atb > QQ24",
+		"pingval_index": 146,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2840,
+			"quistis": 640,
+			"fish1": 0,
+			"fish2": 3440
+		},
+		"rng_path_opening": "153 > 161 > 162 > 167",
+		"rng_path_1": "167 > 168 > 169 > 170 > 175 > 176 > 181 > 183 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"74",
+			"200",
+			"49",
+			"147 --> 148 --> 153",
+			"56",
+			"250",
+			"212",
+			"230"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 154,
@@ -3698,7 +6934,19 @@
 		"rng_start_1": 184,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > SQ18 > QQ17",
+		"pingval_index": 147,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2840,
+			"fish1": 0,
+			"fish2": 80
+		},
+		"rng_path_opening": "154 > 155 > 161 > 167",
+		"rng_path_1": "167 > 168 > 169 > 170 > 175 > 176 > 181 > 182 > 184 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 155,
@@ -3721,7 +6969,19 @@
 		"rng_start_1": 183,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "QQ18 > S atb > Q atb > SQ17",
+		"pingval_index": 148,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 3440,
+			"fish2": 0
+		},
+		"rng_path_opening": "155 > 161 > 162 > 167",
+		"rng_path_1": "167 > 168 > 169 > 170 > 175 > 176 > 181 > 183 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 156,
@@ -3744,7 +7004,30 @@
 		"rng_start_1": 183,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "SQ18 > S atb > Q atb > QQ17",
+		"pingval_index": 149,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 80,
+			"fish2": 2680
+		},
+		"rng_path_opening": "156 > 161 > 162 > 167",
+		"rng_path_1": "167 > 168 > 169 > 170 > 175 > 176 > 181 > 183 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"93",
+			"221",
+			"87",
+			"66",
+			"150 --> 151 --> 156",
+			"12",
+			"121",
+			"37"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 157,
@@ -3767,7 +7050,19 @@
 		"rng_start_1": 183,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > SS26 > Q atb > SQ24",
+		"pingval_index": 150,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3440,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 2440
+		},
+		"rng_path_opening": "157 > 158 > 163 > 164 > 169",
+		"rng_path_1": "169 > 170 > 175 > 176 > 181 > 183 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 158,
@@ -3790,7 +7085,30 @@
 		"rng_start_1": 172,
 		"rng_end_1": 177,
 		"rng_start_2": 189,
-		"rng_end_2": 216
+		"rng_end_2": 216,
+		"actions": "Q atb > QQ16 > S atb",
+		"pingval_index": 151,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 80,
+			"quistis": 3440,
+			"fish1": 2680,
+			"fish2": 0
+		},
+		"rng_path_opening": "158 > 159 > 164",
+		"rng_path_1": "164 > 169 > 170 > 172 > 177 > 181",
+		"rng_path_2": "181 > 182 > 187 > 189 > 216 > 220",
+		"rng_slots": [
+			"64",
+			"98",
+			"151 --> 153 --> 158",
+			"89",
+			"69",
+			"247",
+			"110",
+			"70"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 159,
@@ -3813,10 +7131,44 @@
 		"rng_start_1": 184,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "QQ24 > Q atb > S atb > QQ26",
+		"pingval_index": 152,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 80,
+			"fish1": 2440,
+			"fish2": 200
+		},
+		"rng_path_opening": "159 > 164 > 165 > 166 > 171",
+		"rng_path_1": "171 > 176 > 181 > 182 > 184 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"152 --> 154 --> 159",
+			"124",
+			"132",
+			"44",
+			"50",
+			"233",
+			"29",
+			"22"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"231",
+			"245",
+			"234",
+			"64",
+			"166",
+			"246",
+			"3",
+			"153 --> 154 --> 159",
+			"7"
+		]
 	},
 	{
-		"index": "160 / 163",
+		"index": 160,
 		"pattern": "sa qa SQ24 SS26",
 		"hp1": 118,
 		"hp2": 157,
@@ -3836,7 +7188,65 @@
 		"rng_start_1": 195,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > Q atb > SQ24 > SS26",
+		"pingval_index": 153,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2680,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 920
+		},
+		"rng_path_opening": "160 > 161 > 167 > 168 > 169 > 170 > 175",
+		"rng_path_1": "175 > 176 > 181 > 186 > 193 > 195 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
+	},
+	{
+		"index": 163,
+		"pattern": "sa qa SQ24 SS26",
+		"hp1": 118,
+		"hp2": 157,
+		"hp3": 0,
+		"drop1": 2,
+		"drop2": 3,
+		"drop3": 0,
+		"manip_1": "SS26 > QS54 > SQ27 > S Thunder",
+		"skip_1": 21,
+		"manip_2": "**Hold X** for Thunder",
+		"skip_2": 5,
+		"manip_3": 0,
+		"skip_3": 0,
+		"damage_q1": 51,
+		"globaldamage_q": 51,
+		"globaldamage_s": 106,
+		"rng_start_1": 195,
+		"rng_end_1": 216,
+		"rng_start_2": 223,
+		"rng_end_2": 228,
+		"actions": "S atb > Q atb > SQ24 > SS26",
+		"pingval_index": 156,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 200,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 200
+		},
+		"rng_path_opening": "163 > 164 > 169 > 170 > 175",
+		"rng_path_1": "175 > 176 > 181 > 186 > 193 > 195 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"223",
+			"211",
+			"42",
+			"228",
+			"159",
+			"157 --> 158 --> 163",
+			"236",
+			"78"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 161,
@@ -3859,7 +7269,41 @@
 		"rng_start_1": 184,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > QQ17 > QS18",
+		"pingval_index": 154,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2440,
+			"quistis": 2680,
+			"fish1": 200,
+			"fish2": 0
+		},
+		"rng_path_opening": "161 > 162 > 167 > 168 > 169 > 170 > 175",
+		"rng_path_1": "175 > 176 > 181 > 182 > 184 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"155 --> 156 --> 161",
+			"44",
+			"50",
+			"233",
+			"29",
+			"22",
+			"130",
+			"120"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"46",
+			"155 --> 156 --> 161",
+			"71",
+			"93",
+			"33",
+			"2",
+			"23",
+			"75",
+			"1"
+		]
 	},
 	{
 		"index": 162,
@@ -3882,7 +7326,41 @@
 		"rng_start_1": 189,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > QQ24 > QS26",
+		"pingval_index": 155,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2440,
+			"fish1": 920,
+			"fish2": 1320
+		},
+		"rng_path_opening": "162 > 163 > 164 > 169 > 170 > 175",
+		"rng_path_1": "175 > 176 > 181 > 186 > 187 > 189 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"241",
+			"43",
+			"194",
+			"62",
+			"232",
+			"157 --> 162",
+			"54",
+			"83"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"240",
+			"244",
+			"43",
+			"194",
+			"62",
+			"232",
+			"156 --> 157 --> 162",
+			"54",
+			"6"
+		]
 	},
 	{
 		"index": 164,
@@ -3905,7 +7383,19 @@
 		"rng_start_1": 183,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > Q atb > SQ26 > QS24",
+		"pingval_index": 157,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 920,
+			"quistis": 200,
+			"fish1": 1320,
+			"fish2": 800
+		},
+		"rng_path_opening": "164 > 165 > 166 > 171 > 176",
+		"rng_path_1": "176 > 181 > 183 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 165,
@@ -3928,7 +7418,30 @@
 		"rng_start_1": 184,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > QQ26 > SS17",
+		"pingval_index": 158,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 920,
+			"fish1": 200,
+			"fish2": 0
+		},
+		"rng_path_opening": "165 > 166 > 171 > 176",
+		"rng_path_1": "176 > 181 > 182 > 184 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"252",
+			"16",
+			"102",
+			"30",
+			"237",
+			"138",
+			"68",
+			"160 --> 165"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 166,
@@ -3951,7 +7464,19 @@
 		"rng_start_1": 188,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Back Attack > S atb > Q atb > QS52",
+		"pingval_index": 159,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "167 > 168 > 169 > 170 > 175",
+		"rng_path_1": "175 > 176 > 181 > 186 > 188 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 167,
@@ -3974,7 +7499,19 @@
 		"rng_start_1": 196,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > SS26 > SS26",
+		"pingval_index": 160,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 200,
+			"quistis": 1320,
+			"fish1": 0,
+			"fish2": 3600
+		},
+		"rng_path_opening": "167 > 168 > 169 > 170 > 175 > 176 > 181",
+		"rng_path_1": "181 > 186 > 193 > 194 > 196 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 168,
@@ -3997,7 +7534,41 @@
 		"rng_start_1": 188,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Back Attack > SS36 > S atb > Q atb > QS18",
+		"pingval_index": 161,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "169 > 170 > 175 > 176 > 181",
+		"rng_path_1": "181 > 186 > 188 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"107",
+			"118",
+			"242",
+			"24",
+			"218",
+			"135",
+			"162 --> 163 --> 169",
+			"97"
+		],
+		"rng_slot_chosen": 6,
+		"other_rngs": [
+			"106",
+			"40",
+			"118",
+			"242",
+			"24",
+			"218",
+			"135",
+			"163 --> 169",
+			"7"
+		]
 	},
 	{
 		"index": 169,
@@ -4020,7 +7591,41 @@
 		"rng_start_1": 189,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "SS18 > Q atb > S atb",
+		"pingval_index": 162,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 800,
+			"fish1": 3600,
+			"fish2": 2520
+		},
+		"rng_path_opening": "169 > 170 > 175",
+		"rng_path_1": "175 > 176 > 181 > 186 > 187 > 189 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"126",
+			"209",
+			"164 --> 169",
+			"117",
+			"215",
+			"153",
+			"133",
+			"76"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"124",
+			"137",
+			"189",
+			"209",
+			"164 --> 169",
+			"117",
+			"215",
+			"153",
+			"4"
+		]
 	},
 	{
 		"index": 170,
@@ -4043,7 +7648,19 @@
 		"rng_start_1": 188,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > SS24 > Q atb > QS18",
+		"pingval_index": 163,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1000,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 1440
+		},
+		"rng_path_opening": "170 > 171 > 176 > 181",
+		"rng_path_1": "181 > 186 > 188 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 171,
@@ -4066,7 +7683,30 @@
 		"rng_start_1": 190,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Back Attack > QS34 > SQ36 > S atb > Q atb",
+		"pingval_index": 164,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "172 > 177 > 182 > 183",
+		"rng_path_1": "183 > 188 > 190 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"166 --> 172",
+			"95",
+			"14",
+			"39",
+			"185",
+			"25",
+			"195",
+			"167"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 172,
@@ -4089,7 +7729,30 @@
 		"rng_start_1": 187,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > SS24 > S atb",
+		"pingval_index": 165,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3600,
+			"fish1": 1440,
+			"fish2": 3680
+		},
+		"rng_path_opening": "172 > 173 > 178",
+		"rng_path_1": "178 > 179 > 184 > 185 > 187 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"204",
+			"227",
+			"144",
+			"166 --> 167 --> 172",
+			"104",
+			"61",
+			"129",
+			"115"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 173,
@@ -4112,7 +7775,30 @@
 		"rng_start_1": 187,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Back Attack > QQ36 > SS36 > S atb > Q atb",
+		"pingval_index": 166,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "174 > 179 > 184 > 185",
+		"rng_path_1": "185 > 187 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"230",
+			"20",
+			"245",
+			"234",
+			"64",
+			"168 --> 174",
+			"246",
+			"3"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 174,
@@ -4135,7 +7821,30 @@
 		"rng_start_1": 196,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "QQ26 > Q atb > S atb > SS54",
+		"pingval_index": 167,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1440,
+			"quistis": 2520,
+			"fish1": 3680,
+			"fish2": 2200
+		},
+		"rng_path_opening": "174 > 179 > 180 > 186",
+		"rng_path_1": "186 > 193 > 194 > 196 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"169 --> 174",
+			"185",
+			"25",
+			"195",
+			"167",
+			"182",
+			"0",
+			"59"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 175,
@@ -4158,7 +7867,41 @@
 		"rng_start_1": 196,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > SS26 > QS36",
+		"pingval_index": 168,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1440,
+			"fish1": 0,
+			"fish2": 880
+		},
+		"rng_path_opening": "175 > 176 > 181 > 186",
+		"rng_path_1": "186 > 193 > 194 > 196 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"13",
+			"248",
+			"229",
+			"170 --> 175",
+			"1",
+			"193",
+			"174",
+			"127"
+		],
+		"rng_slot_chosen": 3,
+		"other_rngs": [
+			"10",
+			"6",
+			"240",
+			"35",
+			"248",
+			"229",
+			"169 --> 170 --> 175",
+			"1",
+			"6"
+		]
 	},
 	{
 		"index": 176,
@@ -4181,7 +7924,41 @@
 		"rng_start_1": 189,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb >  QQ26 > Q atb",
+		"pingval_index": 169,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3680,
+			"quistis": 0,
+			"fish1": 2200,
+			"fish2": 0
+		},
+		"rng_path_opening": "176 > 177 > 182",
+		"rng_path_1": "182 > 187 > 189 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"89",
+			"214",
+			"173",
+			"178",
+			"171 --> 176",
+			"221",
+			"87",
+			"66"
+		],
+		"rng_slot_chosen": 4,
+		"other_rngs": [
+			"88",
+			"60",
+			"214",
+			"173",
+			"178",
+			"171 --> 176",
+			"221",
+			"87",
+			"5"
+		]
 	},
 	{
 		"index": 177,
@@ -4204,7 +7981,30 @@
 		"rng_start_1": 203,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "[Q atb 100% // S atb 0%] Q atb > S atb > QS26 > SQ27",
+		"pingval_index": 170,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3680,
+			"fish1": 880,
+			"fish2": 2840
+		},
+		"rng_path_opening": "177 > 178 > 179 > 184 > 193",
+		"rng_path_1": "193 > 200 > 201 > 203 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"70",
+			"70",
+			"171 --> 172 --> 177",
+			"10",
+			"163",
+			"200",
+			"49",
+			"146"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 178,
@@ -4227,7 +8027,30 @@
 		"rng_start_1": 202,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > Q atb > SS26",
+		"pingval_index": 171,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2200,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 520
+		},
+		"rng_path_opening": "178 > 179 > 184",
+		"rng_path_1": "184 > 193 > 200 > 202 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"209",
+			"129",
+			"115",
+			"63",
+			"172 --> 173 --> 178",
+			"126",
+			"179",
+			"15"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 179,
@@ -4250,7 +8073,30 @@
 		"rng_start_1": 203,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > QS26 > SQ27 > S atb",
+		"pingval_index": 172,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 880,
+			"quistis": 2200,
+			"fish1": 2840,
+			"fish2": 2640
+		},
+		"rng_path_opening": "179 > 184 > 185 > 193",
+		"rng_path_1": "193 > 200 > 201 > 203 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"102",
+			"231",
+			"173 --> 174 --> 179",
+			"91",
+			"131",
+			"40",
+			"118",
+			"242"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 180,
@@ -4273,7 +8119,30 @@
 		"rng_start_1": 196,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > QS54",
+		"pingval_index": 173,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 880,
+			"fish1": 520,
+			"fish2": 0
+		},
+		"rng_path_opening": "180 > 181 > 186",
+		"rng_path_1": "186 > 193 > 194 > 196 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"90",
+			"174 --> 175 --> 180",
+			"178",
+			"169",
+			"221",
+			"87",
+			"66",
+			"149"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 181,
@@ -4296,7 +8165,41 @@
 		"rng_start_1": 196,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Struck First > QS27 > SQ18 > S atb > Q atb",
+		"pingval_index": 174,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "182 > 187 > 193 > 194",
+		"rng_path_1": "194 > 196 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"175 --> 176 --> 182",
+			"252",
+			"136",
+			"225",
+			"198",
+			"147",
+			"254",
+			"139"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"17",
+			"193",
+			"175 --> 176 --> 182",
+			"127",
+			"72",
+			"123",
+			"177",
+			"220",
+			"2"
+		]
 	},
 	{
 		"index": 182,
@@ -4319,7 +8222,19 @@
 		"rng_start_1": 196,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "SS27 > Q atb > S atb",
+		"pingval_index": 175,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 520,
+			"quistis": 2840,
+			"fish1": 0,
+			"fish2": 3640
+		},
+		"rng_path_opening": "182 > 187 > 188",
+		"rng_path_1": "188 > 193 > 194 > 196 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232"
 	},
 	{
 		"index": 183,
@@ -4342,7 +8257,30 @@
 		"rng_start_1": 203,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Back Attack > QQ36 > SQ27 > S atb > Q atb",
+		"pingval_index": 176,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "184 > 193 > 200 > 201",
+		"rng_path_1": "201 > 203 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"119",
+			"239",
+			"177 --> 178 --> 184",
+			"201",
+			"21",
+			"116",
+			"137",
+			"189"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 184,
@@ -4365,7 +8303,30 @@
 		"rng_start_1": 209,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "QQ27 > Q atb > SQ27 > S atb",
+		"pingval_index": 177,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2640,
+			"fish1": 3640,
+			"fish2": 2560
+		},
+		"rng_path_opening": "184 > 193 > 194 > 200",
+		"rng_path_1": "200 > 201 > 206 > 207 > 209 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232",
+		"rng_slots": [
+			"18",
+			"174",
+			"127",
+			"72",
+			"123",
+			"178 --> 179 --> 184",
+			"220",
+			"9"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 185,
@@ -4388,7 +8349,19 @@
 		"rng_start_1": 202,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "QQ27 > S atb > Q atb",
+		"pingval_index": 178,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 840,
+			"quistis": 0,
+			"fish1": 3400,
+			"fish2": 760
+		},
+		"rng_path_opening": "185 > 193 > 194",
+		"rng_path_1": "194 > 200 > 202 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 186,
@@ -4411,7 +8384,41 @@
 		"rng_start_1": 203,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Struck First > QQ27 > SQ27 > S atb > Q atb",
+		"pingval_index": 179,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "187 > 193 > 200 > 201",
+		"rng_path_1": "201 > 203 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"214",
+			"180 --> 181 --> 187",
+			"15",
+			"206",
+			"196",
+			"53",
+			"148",
+			"150"
+		],
+		"rng_slot_chosen": 1,
+		"other_rngs": [
+			"211",
+			"63",
+			"171",
+			"126",
+			"181 --> 187",
+			"15",
+			"206",
+			"196",
+			"4"
+		]
 	},
 	{
 		"index": 187,
@@ -4434,7 +8441,30 @@
 		"rng_start_1": 209,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > SQ18 > QQ18",
+		"pingval_index": 180,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3400,
+			"quistis": 3640,
+			"fish1": 760,
+			"fish2": 2480
+		},
+		"rng_path_opening": "187 > 188 > 193 > 200",
+		"rng_path_1": "200 > 201 > 206 > 207 > 209 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"196",
+			"140",
+			"143",
+			"181 --> 182 --> 187",
+			"204",
+			"249",
+			"96",
+			"235"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 188,
@@ -4457,7 +8487,30 @@
 		"rng_start_1": 215,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > QQ27 > QQ25",
+		"pingval_index": 181,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2560,
+			"quistis": 3400,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "188 > 189 > 190 > 191 > 192 > 193 > 200 > 201 > 206",
+		"rng_path_1": "206 > 207 > 212 > 213 > 215 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"192",
+			"182 --> 183 --> 188",
+			"4",
+			"224",
+			"26",
+			"140",
+			"143",
+			"180"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 189,
@@ -4480,7 +8533,19 @@
 		"rng_start_1": 215,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > SQ18 > SQ17",
+		"pingval_index": 182,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 760,
+			"quistis": 2560,
+			"fish1": 2480,
+			"fish2": 0
+		},
+		"rng_path_opening": "189 > 190 > 191 > 192 > 193 > 200 > 201 > 206",
+		"rng_path_1": "206 > 207 > 212 > 213 > 215 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 190,
@@ -4503,7 +8568,30 @@
 		"rng_start_1": 215,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Q atb > S atb > QQ18 > QQ17",
+		"pingval_index": 183,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 760,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "190 > 191 > 192 > 193 > 200 > 201 > 206",
+		"rng_path_1": "206 > 207 > 212 > 213 > 215 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232",
+		"rng_slots": [
+			"144",
+			"38",
+			"65",
+			"51",
+			"183 --> 185 --> 190",
+			"186",
+			"251",
+			"48"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 191,
@@ -4526,7 +8614,19 @@
 		"rng_start_1": 214,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > Q atb > QQ18 > QQ17",
+		"pingval_index": 184,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2480,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 720
+		},
+		"rng_path_opening": "191 > 192 > 193 > 200 > 201 > 206",
+		"rng_path_1": "206 > 207 > 212 > 214 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232"
 	},
 	{
 		"index": 192,
@@ -4549,7 +8649,30 @@
 		"rng_start_1": 217,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Struck First > QQ18 > S atb > Q atb > SQ18",
+		"pingval_index": 185,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "193 > 200 > 201 > 202 > 203 > 204 > 205 > 210",
+		"rng_path_1": "210 > 215 > 217 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247",
+		"rng_slots": [
+			"165",
+			"14",
+			"39",
+			"186 --> 187 --> 193",
+			"25",
+			"195",
+			"167",
+			"182"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 193,
@@ -4572,7 +8695,41 @@
 		"rng_start_1": 220,
 		"rng_end_1": 228,
 		"rng_start_2": 235,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "SQ18 > S atb > Q atb > QQ25 > QS26",
+		"pingval_index": 186,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 720,
+			"fish2": 3480
+		},
+		"rng_path_opening": "193 > 200 > 201 > 206 > 207 > 212",
+		"rng_path_1": "212 > 218 > 220 > 228 > 232",
+		"rng_path_2": "232 > 233 > 235 > 243 > 247",
+		"rng_slots": [
+			"188 --> 193",
+			"100",
+			"18",
+			"55",
+			"253",
+			"119",
+			"226",
+			"181"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"148",
+			"186 --> 188 --> 193",
+			"251",
+			"48",
+			"207",
+			"124",
+			"132",
+			"44",
+			"1"
+		]
 	},
 	{
 		"index": 194,
@@ -4595,7 +8752,19 @@
 		"rng_start_1": 218,
 		"rng_end_1": 228,
 		"rng_start_2": 235,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Struck First > QQ18 > S atb > Q atb > SQ26",
+		"pingval_index": 187,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "195 > 200 > 201 > 202 > 203 > 204 > 205 > 210",
+		"rng_path_1": "210 > 215 > 216 > 218 > 228 > 232",
+		"rng_path_2": "232 > 233 > 235 > 243 > 247"
 	},
 	{
 		"index": 195,
@@ -4618,7 +8787,30 @@
 		"rng_start_1": 217,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "QQ18 > S atb > Q atb > SQ18",
+		"pingval_index": 188,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 720,
+			"quistis": 0,
+			"fish1": 3480,
+			"fish2": 2920
+		},
+		"rng_path_opening": "195 > 200 > 201 > 202 > 203 > 204 > 205 > 210",
+		"rng_path_1": "210 > 215 > 217 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247",
+		"rng_slots": [
+			"100",
+			"31",
+			"189 --> 190 --> 195",
+			"231",
+			"172",
+			"91",
+			"131",
+			"40"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 196,
@@ -4641,7 +8833,19 @@
 		"rng_start_1": 206,
 		"rng_end_1": 216,
 		"rng_start_2": 224,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "Back Attack > SS54 > S atb > Q atb",
+		"pingval_index": 189,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "197 > 198 > 203 > 204",
+		"rng_path_1": "204 > 206 > 216 > 220",
+		"rng_path_2": "220 > 221 > 222 > 224 > 228 > 232"
 	},
 	{
 		"index": 197,
@@ -4664,7 +8868,19 @@
 		"rng_start_1": 212,
 		"rng_end_1": 216,
 		"rng_start_2": 223,
-		"rng_end_2": 228
+		"rng_end_2": 228,
+		"actions": "S atb > QS18 > Q atb",
+		"pingval_index": 190,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3480,
+			"quistis": 1680,
+			"fish1": 2920,
+			"fish2": 2600
+		},
+		"rng_path_opening": "197 > 198 > 203 > 204 > 205 > 210",
+		"rng_path_1": "203 > 204 > 205 > 210 > 212 > 216 > 220",
+		"rng_path_2": "220 > 221 > 223 > 228 > 232"
 	},
 	{
 		"index": 198,
@@ -4687,7 +8903,30 @@
 		"rng_start_1": 218,
 		"rng_end_1": 228,
 		"rng_start_2": 235,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Q atb > S atb > QQ24 > QQ26",
+		"pingval_index": 191,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2480,
+			"quistis": 3480,
+			"fish1": 280,
+			"fish2": 0
+		},
+		"rng_path_opening": "198 > 199 > 204 > 205 > 210",
+		"rng_path_1": "210 > 215 > 216 > 218 > 228 > 232",
+		"rng_path_2": "232 > 233 > 235 > 243 > 247",
+		"rng_slots": [
+			"134",
+			"210",
+			"192 --> 193 --> 198",
+			"74",
+			"32",
+			"8",
+			"86",
+			"160"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 199,
@@ -4710,7 +8949,30 @@
 		"rng_start_1": 226,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "S atb > Q atb > SQ17 > SS18 > QS27",
+		"pingval_index": 192,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2920,
+			"quistis": 2480,
+			"fish1": 2600,
+			"fish2": 120
+		},
+		"rng_path_opening": "199 > 200 > 201 > 206 > 207 > 212 > 218",
+		"rng_path_1": "218 > 219 > 224 > 226 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247",
+		"rng_slots": [
+			"41",
+			"193 --> 194 --> 199",
+			"11",
+			"208",
+			"67",
+			"216",
+			"154",
+			"71"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 200,
@@ -4733,7 +8995,30 @@
 		"rng_start_1": 221,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Q atb > SQ25 > S atb > SS26",
+		"pingval_index": 193,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 280,
+			"quistis": 2920,
+			"fish1": 0,
+			"fish2": 2800
+		},
+		"rng_path_opening": "200 > 201 > 206 > 207 > 212",
+		"rng_path_1": "212 > 218 > 219 > 221 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247",
+		"rng_slots": [
+			"194 --> 195 --> 200",
+			"4",
+			"224",
+			"26",
+			"140",
+			"143",
+			"180",
+			"204"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 201,
@@ -4756,7 +9041,19 @@
 		"rng_start_1": 231,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "S atb > Q atb > QQ18 > SQ17 > QQ17",
+		"pingval_index": 194,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 2600,
+			"quistis": 280,
+			"fish1": 120,
+			"fish2": 1080
+		},
+		"rng_path_opening": "201 > 202 > 203 > 204 > 205 > 210 > 215 > 216 > 217 > 218 > 219 > 224",
+		"rng_path_1": "224 > 229 > 231 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5"
 	},
 	{
 		"index": 202,
@@ -4779,7 +9076,30 @@
 		"rng_start_1": 227,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Q atb > S atb > QQ26 > SQ25",
+		"pingval_index": 195,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2600,
+			"fish1": 2800,
+			"fish2": 0
+		},
+		"rng_path_opening": "202 > 203 > 204 > 205 > 210 > 215",
+		"rng_path_1": "215 > 216 > 217 > 218 > 219 > 224 > 225 > 227 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247",
+		"rng_slots": [
+			"166",
+			"39",
+			"185",
+			"25",
+			"197 --> 202",
+			"167",
+			"182",
+			"0"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 203,
@@ -4802,7 +9122,41 @@
 		"rng_start_1": 231,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "S atb > Q atb > QQ18 > SQ25 > QQ17",
+		"pingval_index": 196,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 120,
+			"quistis": 0,
+			"fish1": 1080,
+			"fish2": 3240
+		},
+		"rng_path_opening": "203 > 204 > 205 > 210 > 215 > 216 > 217 > 218 > 219 > 224",
+		"rng_path_1": "224 > 229 > 231 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5",
+		"rng_slots": [
+			"216",
+			"206",
+			"198 --> 203",
+			"53",
+			"148",
+			"150",
+			"134",
+			"113"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"215",
+			"15",
+			"206",
+			"197 --> 198 --> 203",
+			"53",
+			"148",
+			"150",
+			"134",
+			"3"
+		]
 	},
 	{
 		"index": 204,
@@ -4825,7 +9179,30 @@
 		"rng_start_1": 226,
 		"rng_end_1": 228,
 		"rng_start_2": 235,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "S atb > Q atb > SQ26 > QQ25",
+		"pingval_index": 197,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2800,
+			"quistis": 120,
+			"fish1": 0,
+			"fish2": 1160
+		},
+		"rng_path_opening": "204 > 205 > 210 > 215",
+		"rng_path_1": "215 > 216 > 217 > 218 > 219 > 224 > 226 > 228 > 232",
+		"rng_path_2": "232 > 233 > 235 > 243 > 247",
+		"rng_slots": [
+			"198 --> 199 --> 204",
+			"143",
+			"180",
+			"204",
+			"249",
+			"96",
+			"235",
+			"41"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 205,
@@ -4848,7 +9225,19 @@
 		"rng_start_1": 221,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Q atb > QQ26 > S atb",
+		"pingval_index": 198,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1080,
+			"quistis": 2800,
+			"fish1": 3240,
+			"fish2": 360
+		},
+		"rng_path_opening": "205 > 210 > 211",
+		"rng_path_1": "211 > 212 > 218 > 219 > 221 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247"
 	},
 	{
 		"index": 206,
@@ -4871,7 +9260,41 @@
 		"rng_start_1": 227,
 		"rng_end_1": 228,
 		"rng_start_2": 242,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "Q atb > S atb > QS25 > SQ26",
+		"pingval_index": 199,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1080,
+			"fish1": 1160,
+			"fish2": 3680
+		},
+		"rng_path_opening": "206 > 207 > 208 > 214 > 219",
+		"rng_path_1": "219 > 224 > 225 > 227 > 228 > 232",
+		"rng_path_2": "232 > 239 > 240 > 242 > 243 > 247",
+		"rng_slots": [
+			"201 --> 206",
+			"204",
+			"249",
+			"96",
+			"235",
+			"41",
+			"227",
+			"144"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"4",
+			"255",
+			"92",
+			"200 --> 201 --> 206",
+			"106",
+			"202",
+			"99",
+			"6",
+			"3"
+		]
 	},
 	{
 		"index": 207,
@@ -4894,7 +9317,19 @@
 		"rng_start_1": 226,
 		"rng_end_1": 228,
 		"rng_start_2": 235,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "S atb > Q atb > SS17 > QQ26",
+		"pingval_index": 200,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3240,
+			"quistis": 0,
+			"fish1": 360,
+			"fish2": 680
+		},
+		"rng_path_opening": "207 > 208 > 214 > 219",
+		"rng_path_1": "219 > 224 > 226 > 228 > 232",
+		"rng_path_2": "232 > 233 > 235 > 243 > 247"
 	},
 	{
 		"index": 208,
@@ -4917,7 +9352,30 @@
 		"rng_start_1": 227,
 		"rng_end_1": 228,
 		"rng_start_2": 235,
-		"rng_end_2": 243
+		"rng_end_2": 243,
+		"actions": "QS25 > Q atb > S atb",
+		"pingval_index": 201,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1160,
+			"quistis": 3240,
+			"fish1": 3680,
+			"fish2": 0
+		},
+		"rng_path_opening": "208 > 214 > 215",
+		"rng_path_1": "215 > 216 > 217 > 218 > 219 > 224 > 225 > 227 > 228 > 232",
+		"rng_path_2": "232 > 233 > 235 > 243 > 247",
+		"rng_slots": [
+			"117",
+			"94",
+			"81",
+			"239",
+			"176",
+			"202 --> 203 --> 208",
+			"21",
+			"116"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 209,
@@ -4940,7 +9398,30 @@
 		"rng_start_1": 232,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Q atb > SQ25 > S atb > QQ17",
+		"pingval_index": 202,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 360,
+			"quistis": 1160,
+			"fish1": 680,
+			"fish2": 1760
+		},
+		"rng_path_opening": "209 > 210 > 215 > 216 > 217 > 218 > 219 > 224",
+		"rng_path_1": "224 > 229 > 230 > 232 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5",
+		"rng_slots": [
+			"8",
+			"203 --> 204 --> 209",
+			"99",
+			"6",
+			"240",
+			"35",
+			"248",
+			"229"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 210,
@@ -4963,7 +9444,19 @@
 		"rng_start_1": 236,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "S atb > Q atb > QS27 > QQ24 > SS36",
+		"pingval_index": 203,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3680,
+			"quistis": 360,
+			"fish1": 0,
+			"fish2": 1360
+		},
+		"rng_path_opening": "210 > 211 > 212 > 218 > 219 > 224 > 229",
+		"rng_path_1": "229 > 234 > 236 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5"
 	},
 	{
 		"index": 211,
@@ -4986,7 +9479,19 @@
 		"rng_start_1": 232,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Q atb > QS27 > S atb > QQ24",
+		"pingval_index": 204,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 680,
+			"quistis": 3680,
+			"fish1": 1760,
+			"fish2": 760
+		},
+		"rng_path_opening": "211 > 212 > 218 > 219 > 224",
+		"rng_path_1": "224 > 229 > 230 > 232 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5"
 	},
 	{
 		"index": 212,
@@ -5009,7 +9514,30 @@
 		"rng_start_1": 232,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Q atb > S atb > QS18 > QQ17",
+		"pingval_index": 205,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 680,
+			"fish1": 1360,
+			"fish2": 0
+		},
+		"rng_path_opening": "212 > 213 > 218 > 219 > 224",
+		"rng_path_1": "224 > 229 > 230 > 232 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5",
+		"rng_slots": [
+			"56",
+			"112",
+			"206 --> 207 --> 212",
+			"77",
+			"52",
+			"73",
+			"114",
+			"145"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 213,
@@ -5032,7 +9560,19 @@
 		"rng_start_1": 236,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "S atb > Q atb > QQ18 > SQ17 > QS36",
+		"pingval_index": 206,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1760,
+			"quistis": 0,
+			"fish1": 760,
+			"fish2": 0
+		},
+		"rng_path_opening": "213 > 214 > 219 > 224 > 229",
+		"rng_path_1": "229 > 234 > 236 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5"
 	},
 	{
 		"index": 214,
@@ -5055,7 +9595,19 @@
 		"rng_start_1": 237,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Q atb > S atb > QQ24 > SS36",
+		"pingval_index": 207,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1360,
+			"quistis": 1760,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "214 > 215 > 216 > 217 > 218 > 219 > 224 > 229",
+		"rng_path_1": "229 > 234 > 235 > 237 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5"
 	},
 	{
 		"index": 215,
@@ -5078,7 +9630,30 @@
 		"rng_start_1": 237,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Q atb > S atb > QQ17 > SS36",
+		"pingval_index": 208,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 760,
+			"quistis": 1360,
+			"fish1": 0,
+			"fish2": 3160
+		},
+		"rng_path_opening": "215 > 216 > 217 > 218 > 219 > 224 > 229",
+		"rng_path_1": "229 > 234 > 235 > 237 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5",
+		"rng_slots": [
+			"42",
+			"11",
+			"210 --> 215",
+			"67",
+			"216",
+			"154",
+			"71",
+			"93"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 216,
@@ -5101,7 +9676,19 @@
 		"rng_start_1": 237,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Q atb > S atb > SQ24 > QS36",
+		"pingval_index": 209,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 760,
+			"fish1": 0,
+			"fish2": 1960
+		},
+		"rng_path_opening": "216 > 217 > 218 > 219 > 224 > 229",
+		"rng_path_1": "229 > 234 > 235 > 237 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5"
 	},
 	{
 		"index": 217,
@@ -5124,7 +9711,19 @@
 		"rng_start_1": 227,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Back Attack > SQ48 > S atb > Q atb",
+		"pingval_index": 210,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "218 > 219 > 224 > 225",
+		"rng_path_1": "225 > 227 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5"
 	},
 	{
 		"index": 218,
@@ -5147,7 +9746,30 @@
 		"rng_start_1": 232,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "QQ24 > S atb > Q atb",
+		"pingval_index": 211,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 1960,
+			"fish2": 2640
+		},
+		"rng_path_opening": "218 > 219 > 224 > 225",
+		"rng_path_1": "225 > 230 > 232 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5",
+		"rng_slots": [
+			"220",
+			"150",
+			"134",
+			"113",
+			"212 --> 213 --> 218",
+			"42",
+			"228",
+			"159"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 219,
@@ -5170,7 +9792,30 @@
 		"rng_start_1": 246,
 		"rng_end_1": 1,
 		"rng_start_2": 8,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "S atb > Q atb > SQ17 > SS18 > QS26",
+		"pingval_index": 212,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3160,
+			"quistis": 0,
+			"fish1": 320,
+			"fish2": 0
+		},
+		"rng_path_opening": "219 > 220 > 221 > 227 > 228 > 234 > 239",
+		"rng_path_1": "239 > 244 > 246 > 1 > 5",
+		"rng_path_2": "5 > 6 > 8 > 16 > 20",
+		"rng_slots": [
+			"77",
+			"56",
+			"250",
+			"213 --> 214 --> 219",
+			"230",
+			"203",
+			"243",
+			"222"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 220,
@@ -5193,7 +9838,19 @@
 		"rng_start_1": 231,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Struck First > QQ17 > S atb > Q atb",
+		"pingval_index": 213,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "221 > 227 > 228 > 229",
+		"rng_path_1": "229 > 231 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5"
 	},
 	{
 		"index": 221,
@@ -5216,7 +9873,30 @@
 		"rng_start_1": 237,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "SQ17 > Q atb > S atb",
+		"pingval_index": 214,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 320,
+			"quistis": 1960,
+			"fish1": 0,
+			"fish2": 2960
+		},
+		"rng_path_opening": "221 > 227 > 228 > 234",
+		"rng_path_1": "228 > 234 > 235 > 237 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5",
+		"rng_slots": [
+			"85",
+			"187",
+			"241",
+			"28",
+			"60",
+			"215 --> 216 --> 221",
+			"173",
+			"178"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 222,
@@ -5239,7 +9919,30 @@
 		"rng_start_1": 236,
 		"rng_end_1": 243,
 		"rng_start_2": 250,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "S atb > Q atb > QS52",
+		"pingval_index": 215,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2640,
+			"quistis": 320,
+			"fish1": 0,
+			"fish2": 1760
+		},
+		"rng_path_opening": "222 > 223 > 224 > 229",
+		"rng_path_1": "229 > 234 > 236 > 243 > 247",
+		"rng_path_2": "247 > 248 > 250 > 1 > 5",
+		"rng_slots": [
+			"128",
+			"117",
+			"216 --> 217 --> 222",
+			"153",
+			"133",
+			"76",
+			"79",
+			"210"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 223,
@@ -5262,7 +9965,30 @@
 		"rng_start_1": 237,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Back Attack > QS72 > SS18 > S atb > Q atb",
+		"pingval_index": 216,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "224 > 229 > 234 > 235",
+		"rng_path_1": "235 > 237 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5",
+		"rng_slots": [
+			"39",
+			"108",
+			"27",
+			"192",
+			"11",
+			"208",
+			"67",
+			"218 --> 224"
+		],
+		"rng_slot_chosen": 7
 	},
 	{
 		"index": 224,
@@ -5285,7 +10011,19 @@
 		"rng_start_1": 238,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Struck First > QQ19 > SS18 > S atb > Q atb",
+		"pingval_index": 217,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "225 > 230 > 235 > 236",
+		"rng_path_1": "236 > 238 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5"
 	},
 	{
 		"index": 225,
@@ -5308,7 +10046,30 @@
 		"rng_start_1": 246,
 		"rng_end_1": 1,
 		"rng_start_2": 8,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "S atb > Q atb > SS27 > QS18",
+		"pingval_index": 218,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2960,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 2880
+		},
+		"rng_path_opening": "225 > 226 > 227 > 228 > 234 > 239",
+		"rng_path_1": "239 > 244 > 246 > 1 > 5",
+		"rng_path_2": "5 > 6 > 8 > 16 > 20",
+		"rng_slots": [
+			"110",
+			"219 --> 220 --> 225",
+			"135",
+			"161",
+			"97",
+			"111",
+			"190",
+			"90"
+		],
+		"rng_slot_chosen": 1
 	},
 	{
 		"index": 226,
@@ -5331,7 +10092,41 @@
 		"rng_start_1": 247,
 		"rng_end_1": 1,
 		"rng_start_2": 8,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "Q atb > S atb > SS18 > QS18",
+		"pingval_index": 219,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1760,
+			"quistis": 2960,
+			"fish1": 3320,
+			"fish2": 1200
+		},
+		"rng_path_opening": "226 > 227 > 228 > 234 > 239",
+		"rng_path_1": "239 > 244 > 245 > 247 > 1 > 5",
+		"rng_path_2": "5 > 6 > 8 > 16 > 20",
+		"rng_slots": [
+			"49",
+			"33",
+			"2",
+			"23",
+			"75",
+			"221 --> 226",
+			"17",
+			"175"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"47",
+			"71",
+			"93",
+			"33",
+			"2",
+			"23",
+			"75",
+			"220 --> 221 --> 226",
+			"7"
+		]
 	},
 	{
 		"index": 227,
@@ -5354,7 +10149,30 @@
 		"rng_start_1": 242,
 		"rng_end_1": 243,
 		"rng_start_2": 251,
-		"rng_end_2": 1
+		"rng_end_2": 1,
+		"actions": "Struck First > QS27 > SS18 > S atb > Q atb",
+		"pingval_index": 220,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "228 > 234 > 239 > 240",
+		"rng_path_1": "240 > 242 > 243 > 247",
+		"rng_path_2": "247 > 248 > 249 > 251 > 1 > 5",
+		"rng_slots": [
+			"19",
+			"127",
+			"72",
+			"123",
+			"177",
+			"221 --> 222 --> 228",
+			"9",
+			"34"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 228,
@@ -5377,7 +10195,19 @@
 		"rng_start_1": 246,
 		"rng_end_1": 1,
 		"rng_start_2": 8,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "S atb > SS18 > Q atb > QS18",
+		"pingval_index": 221,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 3320,
+			"quistis": 0,
+			"fish1": 1200,
+			"fish2": 3360
+		},
+		"rng_path_opening": "228 > 229 > 234 > 239",
+		"rng_path_1": "239 > 244 > 246 > 1 > 5",
+		"rng_path_2": "5 > 6 > 8 > 16 > 20"
 	},
 	{
 		"index": 229,
@@ -5400,7 +10230,30 @@
 		"rng_start_1": 249,
 		"rng_end_1": 1,
 		"rng_start_2": 13,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "Q atb > S atb > QS18 > SQ17",
+		"pingval_index": 222,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2880,
+			"quistis": 3320,
+			"fish1": 160,
+			"fish2": 0
+		},
+		"rng_path_opening": "229 > 230 > 235 > 241",
+		"rng_path_1": "241 > 246 > 247 > 249 > 1 > 5",
+		"rng_path_2": "5 > 10 > 11 > 13 > 16 > 20",
+		"rng_slots": [
+			"80",
+			"230",
+			"203",
+			"243",
+			"223 --> 224 --> 229",
+			"107",
+			"187",
+			"241"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 230,
@@ -5423,7 +10276,30 @@
 		"rng_start_1": 249,
 		"rng_end_1": 1,
 		"rng_start_2": 9,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "QS18 > Q atb > S atb > SQ25",
+		"pingval_index": 223,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1200,
+			"quistis": 2880,
+			"fish1": 3360,
+			"fish2": 0
+		},
+		"rng_path_opening": "230 > 235 > 236 > 241",
+		"rng_path_1": "241 > 246 > 247 > 249 > 1 > 5",
+		"rng_path_2": "5 > 6 > 7 > 9 > 16 > 20",
+		"rng_slots": [
+			"34",
+			"57",
+			"122",
+			"224 --> 225 --> 230",
+			"142",
+			"84",
+			"108",
+			"27"
+		],
+		"rng_slot_chosen": 3
 	},
 	{
 		"index": 231,
@@ -5446,7 +10322,30 @@
 		"rng_start_1": 2,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > SS18 > QQ18",
+		"pingval_index": 224,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 160,
+			"quistis": 1200,
+			"fish1": 0,
+			"fish2": 1400
+		},
+		"rng_path_opening": "231 > 232 > 239 > 244",
+		"rng_path_1": "244 > 245 > 246 > 247 > 248 > 255 > 0 > 2 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"191",
+			"226",
+			"181",
+			"4",
+			"225 --> 226 --> 231",
+			"26",
+			"140",
+			"143"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 232,
@@ -5469,7 +10368,41 @@
 		"rng_start_1": 6,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Struck First > QS26 > SQ26 > S atb > Q atb > SQ25",
+		"pingval_index": 225,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "233 > 239 > 244 > 245 > 246 > 247 > 248 > 255",
+		"rng_path_1": "255 > 4 > 6 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"226 --> 227 --> 233",
+			"228",
+			"159",
+			"156",
+			"236",
+			"78",
+			"20",
+			"245"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"176",
+			"226 --> 227 --> 233",
+			"198",
+			"147",
+			"254",
+			"139",
+			"217",
+			"184",
+			"1"
+		]
 	},
 	{
 		"index": 233,
@@ -5492,7 +10425,30 @@
 		"rng_start_1": 2,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > SS26 > S atb > QQ18",
+		"pingval_index": 226,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3360,
+			"fish1": 1400,
+			"fish2": 3280
+		},
+		"rng_path_opening": "233 > 234 > 239 > 244",
+		"rng_path_1": "244 > 245 > 246 > 247 > 248 > 255 > 0 > 2 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"188",
+			"55",
+			"253",
+			"119",
+			"228 --> 233",
+			"181",
+			"4",
+			"224"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 234,
@@ -5515,7 +10471,41 @@
 		"rng_start_1": 2,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > Q atb > SQ17 > QS27",
+		"pingval_index": 227,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 360
+		},
+		"rng_path_opening": "234 > 235 > 241 > 246",
+		"rng_path_1": "246 > 247 > 248 > 255 > 1 > 2 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"202",
+			"235",
+			"41",
+			"228 --> 229 --> 234",
+			"144",
+			"165",
+			"104",
+			"61"
+		],
+		"rng_slot_chosen": 3,
+		"other_rngs": [
+			"200",
+			"249",
+			"96",
+			"235",
+			"41",
+			"228 --> 229 --> 234",
+			"144",
+			"165",
+			"5"
+		]
 	},
 	{
 		"index": 235,
@@ -5538,7 +10528,41 @@
 		"rng_start_1": 249,
 		"rng_end_1": 1,
 		"rng_start_2": 8,
-		"rng_end_2": 16
+		"rng_end_2": 16,
+		"actions": "QQ25 > S atb > Q atb",
+		"pingval_index": 228,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1400,
+			"quistis": 0,
+			"fish1": 3280,
+			"fish2": 1280
+		},
+		"rng_path_opening": "235 > 241 > 242",
+		"rng_path_1": "242 > 247 > 249 > 1 > 5",
+		"rng_path_2": "5 > 6 > 8 > 16 > 20",
+		"rng_slots": [
+			"224",
+			"42",
+			"229 --> 230 --> 235",
+			"159",
+			"156",
+			"236",
+			"78",
+			"20"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"222",
+			"113",
+			"211",
+			"42",
+			"229 --> 230 --> 235",
+			"159",
+			"156",
+			"236",
+			"4"
+		]
 	},
 	{
 		"index": 236,
@@ -5561,7 +10585,41 @@
 		"rng_start_1": 6,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Back Attack > SS36 > S atb > Q atb > QQ34",
+		"pingval_index": 229,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "237 > 238 > 243 > 244 > 245 > 246 > 247 > 248 > 255",
+		"rng_path_1": "255 > 4 > 6 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"230 --> 231 --> 237",
+			"78",
+			"20",
+			"245",
+			"234",
+			"64",
+			"166",
+			"246"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"14",
+			"230 --> 231 --> 237",
+			"168",
+			"1",
+			"193",
+			"174",
+			"127",
+			"72",
+			"1"
+		]
 	},
 	{
 		"index": 237,
@@ -5584,7 +10642,30 @@
 		"rng_start_1": 1,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > SS18 > Q atb > QQ24",
+		"pingval_index": 230,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 3280,
+			"quistis": 0,
+			"fish1": 1280,
+			"fish2": 2800
+		},
+		"rng_path_opening": "237 > 238 > 243 > 248",
+		"rng_path_1": "248 > 255 > 1 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"75",
+			"49",
+			"146",
+			"56",
+			"250",
+			"212",
+			"231 --> 232 --> 237",
+			"203"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 238,
@@ -5607,7 +10688,19 @@
 		"rng_start_1": 7,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > QQ18 > SQ17",
+		"pingval_index": 231,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 360,
+			"quistis": 3280,
+			"fish1": 1120,
+			"fish2": 0
+		},
+		"rng_path_opening": "238 > 239 > 244 > 245 > 246 > 247 > 248 > 255",
+		"rng_path_1": "255 > 4 > 5 > 7 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60"
 	},
 	{
 		"index": 239,
@@ -5630,7 +10723,30 @@
 		"rng_start_1": 6,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "QQ18 > S atb > Q atb > QQ17",
+		"pingval_index": 232,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1280,
+			"quistis": 360,
+			"fish1": 2800,
+			"fish2": 800
+		},
+		"rng_path_opening": "239 > 244 > 245 > 246 > 247 > 248 > 255",
+		"rng_path_1": "255 > 4 > 6 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"243",
+			"62",
+			"233 --> 234 --> 239",
+			"155",
+			"54",
+			"83",
+			"46",
+			"141"
+		],
+		"rng_slot_chosen": 2
 	},
 	{
 		"index": 240,
@@ -5653,7 +10769,30 @@
 		"rng_start_1": 7,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > SS18 > QQ17",
+		"pingval_index": 233,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1120,
+			"quistis": 1280,
+			"fish1": 0,
+			"fish2": 1960
+		},
+		"rng_path_opening": "240 > 241 > 246 > 247 > 248 > 255",
+		"rng_path_1": "255 > 4 > 5 > 7 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"153",
+			"132",
+			"44",
+			"50",
+			"235 --> 240",
+			"29",
+			"22",
+			"130"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 241,
@@ -5676,7 +10815,30 @@
 		"rng_start_1": 1,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > Q atb > QS24",
+		"pingval_index": 234,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2800,
+			"quistis": 1120,
+			"fish1": 800,
+			"fish2": 480
+		},
+		"rng_path_opening": "241 > 242 > 247",
+		"rng_path_1": "247 > 248 > 255 > 1 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"227",
+			"156",
+			"236",
+			"78",
+			"20",
+			"245",
+			"235 --> 236 --> 241",
+			"64"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 242,
@@ -5699,7 +10861,30 @@
 		"rng_start_1": 2,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > QQ17 > S atb",
+		"pingval_index": 235,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2800,
+			"fish1": 1960,
+			"fish2": 0
+		},
+		"rng_path_opening": "242 > 243 > 248",
+		"rng_path_1": "248 > 255 > 0 > 2 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"198",
+			"180",
+			"204",
+			"249",
+			"96",
+			"236 --> 237 --> 242",
+			"41",
+			"227"
+		],
+		"rng_slot_chosen": 5
 	},
 	{
 		"index": 243,
@@ -5722,7 +10907,30 @@
 		"rng_start_1": 6,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > Q atb > QQ25",
+		"pingval_index": 236,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 800,
+			"quistis": 0,
+			"fish1": 480,
+			"fish2": 0
+		},
+		"rng_path_opening": "243 > 244 > 245 > 246 > 247 > 248 > 255",
+		"rng_path_1": "255 > 4 > 6 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"238 --> 243",
+			"3",
+			"152",
+			"197",
+			"7",
+			"244",
+			"43",
+			"194"
+		],
+		"rng_slot_chosen": 0
 	},
 	{
 		"index": 244,
@@ -5745,7 +10953,41 @@
 		"rng_start_1": 11,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > Q atb > QQ17 > SQ24",
+		"pingval_index": 237,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1960,
+			"quistis": 800,
+			"fish1": 0,
+			"fish2": 1920
+		},
+		"rng_path_opening": "244 > 245 > 246 > 247 > 248 > 255 > 4",
+		"rng_path_1": "4 > 9 > 11 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"251",
+			"82",
+			"16",
+			"102",
+			"30",
+			"238 --> 239 --> 244",
+			"138",
+			"68"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"250",
+			"13",
+			"82",
+			"16",
+			"102",
+			"30",
+			"239 --> 244",
+			"138",
+			"6"
+		]
 	},
 	{
 		"index": 245,
@@ -5768,7 +11010,41 @@
 		"rng_start_1": 12,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > QQ25 > SQ17",
+		"pingval_index": 238,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 480,
+			"quistis": 1960,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "245 > 246 > 247 > 248 > 255 > 4",
+		"rng_path_1": "4 > 9 > 10 > 12 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"27",
+			"125",
+			"240 --> 245",
+			"157",
+			"88",
+			"213",
+			"85",
+			"36"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"25",
+			"34",
+			"109",
+			"125",
+			"239 --> 240 --> 245",
+			"157",
+			"88",
+			"213",
+			"4"
+		]
 	},
 	{
 		"index": 246,
@@ -5791,7 +11067,19 @@
 		"rng_start_1": 12,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > SQ17 > QQ24",
+		"pingval_index": 239,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 480,
+			"fish1": 1920,
+			"fish2": 2720
+		},
+		"rng_path_opening": "246 > 247 > 248 > 249 > 255 > 4",
+		"rng_path_1": "4 > 9 > 10 > 12 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60"
 	},
 	{
 		"index": 247,
@@ -5814,7 +11102,19 @@
 		"rng_start_1": 7,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Back Attack > QQ34 > SQ17 > S atb > Q atb",
+		"pingval_index": 240,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "248 > 255 > 4 > 5",
+		"rng_path_1": "5 > 7 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60"
 	},
 	{
 		"index": 248,
@@ -5837,7 +11137,41 @@
 		"rng_start_1": 7,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "SQ17 > QQ17 > S atb > Q atb",
+		"pingval_index": 241,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 1920,
+			"quistis": 0,
+			"fish1": 2720,
+			"fish2": 3000
+		},
+		"rng_path_opening": "248 > 255 > 4 > 5",
+		"rng_path_1": "5 > 7 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"82",
+			"243",
+			"222",
+			"107",
+			"187",
+			"242 --> 243 --> 248",
+			"28",
+			"60"
+		],
+		"rng_slot_chosen": 5,
+		"other_rngs": [
+			"81",
+			"203",
+			"243",
+			"222",
+			"107",
+			"187",
+			"242 --> 243 --> 248",
+			"28",
+			"6"
+		]
 	},
 	{
 		"index": 249,
@@ -5860,7 +11194,19 @@
 		"rng_start_1": 7,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > SQ25",
+		"pingval_index": 242,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1920,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "249 > 250 > 255",
+		"rng_path_1": "255 > 4 > 5 > 7 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60"
 	},
 	{
 		"index": 250,
@@ -5883,7 +11229,30 @@
 		"rng_start_1": 11,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "S atb > Q atb > SS16",
+		"pingval_index": 243,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 2720,
+			"quistis": 0,
+			"fish1": 3000,
+			"fish2": 1360
+		},
+		"rng_path_opening": "250 > 251 > 252 > 1",
+		"rng_path_1": "1 > 2 > 3 > 9 > 11 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"79",
+			"212",
+			"230",
+			"203",
+			"245 --> 250",
+			"222",
+			"107",
+			"187"
+		],
+		"rng_slot_chosen": 4
 	},
 	{
 		"index": 251,
@@ -5906,7 +11275,41 @@
 		"rng_start_1": 12,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Q atb > S atb > QS24",
+		"pingval_index": 244,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 2720,
+			"fish1": 0,
+			"fish2": 0
+		},
+		"rng_path_opening": "251 > 252 > 1",
+		"rng_path_1": "1 > 2 > 3 > 9 > 10 > 12 > 16 > 20",
+		"rng_path_2": "20 > 21 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"246 --> 251",
+			"232",
+			"155",
+			"54",
+			"83",
+			"46",
+			"141",
+			"13"
+		],
+		"rng_slot_chosen": 0,
+		"other_rngs": [
+			"235",
+			"246",
+			"3",
+			"152",
+			"197",
+			"7",
+			"245 --> 246 --> 251",
+			"43",
+			"6"
+		]
 	},
 	{
 		"index": 252,
@@ -5929,7 +11332,30 @@
 		"rng_start_1": 6,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "Struck First > QS17 > S atb > Q atb",
+		"pingval_index": 245,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 0,
+			"fish1": 4000,
+			"fish2": 4000
+		},
+		"rng_path_opening": "253 > 2 > 3 > 4",
+		"rng_path_1": "4 > 6 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"226",
+			"159",
+			"156",
+			"236",
+			"78",
+			"20",
+			"247 --> 253",
+			"234"
+		],
+		"rng_slot_chosen": 6
 	},
 	{
 		"index": 253,
@@ -5952,7 +11378,41 @@
 		"rng_start_1": 12,
 		"rng_end_1": 16,
 		"rng_start_2": 28,
-		"rng_end_2": 56
+		"rng_end_2": 56,
+		"actions": "SS24 > Q atb > S atb",
+		"pingval_index": 246,
+		"found_by": "random",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 3000,
+			"fish1": 0,
+			"fish2": 3720
+		},
+		"rng_path_opening": "253 > 2 > 3",
+		"rng_path_1": "3 > 9 > 10 > 12 > 16 > 20",
+		"rng_path_2": "20 > 25 > 26 > 28 > 56 > 60",
+		"rng_slots": [
+			"234",
+			"166",
+			"247 --> 248 --> 253",
+			"3",
+			"152",
+			"197",
+			"7",
+			"244"
+		],
+		"rng_slot_chosen": 2,
+		"other_rngs": [
+			"233",
+			"64",
+			"166",
+			"248 --> 253",
+			"3",
+			"152",
+			"197",
+			"7",
+			"3"
+		]
 	},
 	{
 		"index": 254,
@@ -5977,7 +11437,20 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "SS25 > S atb > Q atb > QS36",
+		"pingval_index": 247,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 1360,
+			"quistis": 0,
+			"fish1": 0,
+			"fish2": 2320
+		},
+		"rng_path_opening": "254 > 3 > 4 > 9",
+		"rng_path_1": "9 > 10 > 15 > 16 > 21 > 26 > 28 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	},
 	{
 		"index": 255,
@@ -6002,6 +11475,19 @@
 		"rng_start_2": 69,
 		"rng_end_2": 96,
 		"rng_start_3": 69,
-		"rng_end_3": 90
+		"rng_end_3": 90,
+		"actions": "QQ24 > Q atb > SQ17 > S atb",
+		"pingval_index": 248,
+		"found_by": "brute force",
+		"starting_atb": {
+			"squall": 0,
+			"quistis": 1360,
+			"fish1": 3720,
+			"fish2": 1480
+		},
+		"rng_path_opening": "255 > 4 > 5 > 10",
+		"rng_path_1": "10 > 15 > 16 > 21 > 26 > 27 > 29 > 56 > 60",
+		"rng_path_2": "60 > 61 > 67 > 69 > 96 > 100",
+		"rng_path_3": "60 > 61 > 67 > 69 > 90 > 94"
 	}
 ]

@@ -99,3 +99,28 @@
   cursor: pointer;
   border-radius: var(--mantine-radius-sm);
 }
+
+/* Stats for nerds: a full-width panel under the row's runner-facing cells. */
+.kai-grid > .kai-nerd-cell {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--mantine-spacing-xs) var(--mantine-spacing-lg);
+  padding-top: 0;
+  font-size: var(--mantine-font-size-xs);
+}
+.kai-nerd-list {
+  margin: 0;
+}
+.kai-nerd-item {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  gap: var(--mantine-spacing-xs);
+}
+.kai-nerd-item dt {
+  color: var(--mantine-color-dimmed);
+}
+.kai-nerd-item dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}

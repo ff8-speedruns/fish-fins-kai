@@ -1,6 +1,15 @@
 import { memo, useMemo, useRef, useState } from 'react';
 import PropTypes from 'prop-types';
-import { Box, Group, NumberInput, SegmentedControl, Stack, Text, TextInput } from '@mantine/core';
+import {
+  Box,
+  Group,
+  NumberInput,
+  SegmentedControl,
+  Stack,
+  Switch,
+  Text,
+  TextInput,
+} from '@mantine/core';
 import { useDebouncedValue } from '@mantine/hooks';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import { ToolShell } from '@ff8-speedruns/ui';
@@ -11,6 +20,7 @@ import { renderManip, renderPattern } from './lib/markup';
 import KaivelButton from './components/KaivelButton';
 import MoveKeypad from './components/MoveKeypad';
 import MoveLegend from './components/MoveLegend';
+import NerdStats, { NerdReference } from './components/NerdStats';
 import './app.css';
 
 // The three ways the ATB column can be read. "Limits + refresh" is the default
@@ -61,6 +71,8 @@ PatternCell.propTypes = {
 
 // The table grows with its rows up to this height, then scrolls.
 const MAX_TABLE_HEIGHT = 560;
+
+const NERD_STATS_LABEL = 'Stats for nerds';
 
 const ATB_UNITS = { limits: 'Limits', limit: 'Limit', refresh: 'Refresh' };
 
@@ -114,7 +126,8 @@ AtbCell.propTypes = {
 };
 
 // Every prop here is a primitive (string/number), destructured out of the
-// buildRow() result rather than passed as a single object, so that a row
+// buildRow() result rather than passed as a single object (nerdData is the
+// imported data row, so its reference never changes), so that a row
 // whose computed values happen to be unchanged between two renders - the
 // common case while typing a pattern with Q HP held steady - correctly skips
 // re-rendering (React.memo's default comparison works on primitive values;
@@ -137,6 +150,7 @@ const ResultRow = memo(function ResultRow({
   fish2limits,
   fish2refreshesToLastLimit,
   mode,
+  nerdData,
 }) {
   if (reset) {
     return (
@@ -153,6 +167,7 @@ const ResultRow = memo(function ResultRow({
             RESET because {reset}
           </Text>
         </div>
+        {nerdData && <NerdStats data={nerdData} />}
       </div>
     );
   }
@@ -191,6 +206,7 @@ const ResultRow = memo(function ResultRow({
       <div role="cell" className="ff8-vtable-cell">
         {renderManip(fish2Sequence)}
       </div>
+      {nerdData && <NerdStats data={nerdData} />}
     </div>
   );
 });
@@ -212,12 +228,14 @@ ResultRow.propTypes = {
   fish2limits: PropTypes.number,
   fish2refreshesToLastLimit: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   mode: PropTypes.oneOf(['waves', 'limits', 'refresh']),
+  nerdData: PropTypes.object,
 };
 
 export default function App() {
   const [qhp, setQhp] = useState('');
   const [pattern, setPattern] = useState('');
   const [mode, setMode] = useState('waves');
+  const [showNerdStats, setShowNerdStats] = useState(false);
 
   // Both inputs stay controlled and instant; only the RNG recompute (up to
   // three limit-break simulations per row, across every matching row) and the
@@ -229,7 +247,7 @@ export default function App() {
     // Playable rows first; resets only say which openings to skip.
     () =>
       matchingRows(rows, debouncedPattern)
-        .map((row) => buildRow(row, debouncedQhp))
+        .map((row) => ({ ...buildRow(row, debouncedQhp), data: row }))
         .toSorted((a, b) => Boolean(a.reset) - Boolean(b.reset)),
     [debouncedPattern, debouncedQhp]
   );
@@ -259,7 +277,7 @@ export default function App() {
       title={
         <Group gap="xs" wrap="nowrap">
           <KaivelButton />
-          <span>Fin Manip KAI</span>
+          <span>Kaivel&apos;s Fin Manip</span>
         </Group>
       }
       status="working"
@@ -308,7 +326,15 @@ export default function App() {
               starts.
             </Text>
           </Stack>
-          <SegmentedControl size="xs" data={MODES} value={mode} onChange={setMode} />
+          <Group gap="md">
+            <Switch
+              size="xs"
+              label={NERD_STATS_LABEL}
+              checked={showNerdStats}
+              onChange={(event) => setShowNerdStats(event.currentTarget.checked)}
+            />
+            <SegmentedControl size="xs" data={MODES} value={mode} onChange={setMode} />
+          </Group>
         </Group>
 
         <Box className="ff8-vtable" role="table" aria-label="Fish fin patterns">
@@ -361,6 +387,7 @@ export default function App() {
                     fish2limits={row.fish2limits}
                     fish2refreshesToLastLimit={row.fish2refreshesToLastLimit}
                     mode={mode}
+                    nerdData={showNerdStats ? row.data : null}
                   />
                 );
               })}
@@ -373,6 +400,8 @@ export default function App() {
             No pattern matches “{pattern}”.
           </Text>
         )}
+
+        {showNerdStats && <NerdReference />}
 
         <MoveLegend />
       </Stack>
