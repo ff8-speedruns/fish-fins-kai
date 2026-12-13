@@ -10,7 +10,7 @@ import {
   Text,
   TextInput,
 } from '@mantine/core';
-import { useDebouncedValue } from '@mantine/hooks';
+import { useDebouncedValue, useLocalStorage } from '@mantine/hooks';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import { ToolShell } from '@ff8-speedruns/ui';
 import rows from './data/kaivel.json';
@@ -73,6 +73,8 @@ PatternCell.propTypes = {
 const MAX_TABLE_HEIGHT = 560;
 
 const NERD_STATS_LABEL = 'Stats for nerds';
+const KEYPAD_LABEL = 'Input buttons';
+const KEYPAD_STORAGE_KEY = 'fish-fins-kai:show-keypad';
 
 const ATB_UNITS = { limits: 'Limits', limit: 'Limit', refresh: 'Refresh' };
 
@@ -236,6 +238,10 @@ export default function App() {
   const [pattern, setPattern] = useState('');
   const [mode, setMode] = useState('waves');
   const [showNerdStats, setShowNerdStats] = useState(false);
+  const [showKeypad, setShowKeypad] = useLocalStorage({
+    key: KEYPAD_STORAGE_KEY,
+    defaultValue: false,
+  });
 
   // Both inputs stay controlled and instant; only the RNG recompute (up to
   // three limit-break simulations per row, across every matching row) and the
@@ -287,7 +293,7 @@ export default function App() {
       size="xl"
     >
       <Stack gap="md">
-        <Group wrap>
+        <Group wrap align="flex-end">
           <NumberInput
             label="Pre-fight Q HP"
             placeholder="Quistis HP"
@@ -304,16 +310,24 @@ export default function App() {
             onChange={(event) => setPattern(event.currentTarget.value)}
             style={{ flex: 1 }}
           />
+          <Switch
+            label={KEYPAD_LABEL}
+            checked={showKeypad}
+            onChange={(event) => setShowKeypad(event.currentTarget.checked)}
+            mb={8}
+          />
         </Group>
 
-        <MoveKeypad
-          key={pattern}
-          options={moveOptions}
-          onChoose={setPattern}
-          onUndo={() => setPattern(dropLastMove(pattern))}
-          onClear={() => setPattern('')}
-          canUndo={pattern.trim() !== ''}
-        />
+        {showKeypad && (
+          <MoveKeypad
+            key={pattern}
+            options={moveOptions}
+            onChoose={setPattern}
+            onUndo={() => setPattern(dropLastMove(pattern))}
+            onClear={() => setPattern('')}
+            canUndo={pattern.trim() !== ''}
+          />
+        )}
 
         <Group justify="space-between" align="flex-end">
           <Stack gap={2}>
