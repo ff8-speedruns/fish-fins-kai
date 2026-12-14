@@ -38,9 +38,10 @@
   display: grid;
   min-width: var(--kai-table-min-width);
   grid-template-columns:
-    10rem 3.5rem
-    8rem minmax(10rem, 2fr)
-    8rem minmax(10rem, 2fr);
+    10rem
+    minmax(10rem, 2fr) 8rem
+    minmax(10rem, 2fr) 8rem
+    3.5rem;
   align-items: center;
 }
 /* Header and rows share one scroll element, so they always share a width. */

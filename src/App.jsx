@@ -10,7 +10,7 @@ import {
   Text,
   TextInput,
 } from '@mantine/core';
-import { useDebouncedValue, useLocalStorage } from '@mantine/hooks';
+import { useDebouncedValue, useLocalStorage, useMediaQuery } from '@mantine/hooks';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import { ToolShell } from '@ff8-speedruns/ui';
 import rows from './data/kaivel.json';
@@ -34,20 +34,21 @@ const MODES = [
 
 // Header labels in column order. Widths live in .kai-grid (app.css) so the
 // header and every row share one grid template. Each fish's columns form a
-// group, ATB first because it is what the runner acts on.
+// group; Fins also opens with a line so the last fish group is closed off.
 const COLUMNS = [
   { key: 'pattern', label: 'Pattern' },
-  { key: 'fins', label: 'Fins' },
-  { key: 'atb1', label: 'ATB', groupStart: true },
-  { key: 'fish1', label: 'Manip' },
-  { key: 'atb2', label: 'ATB', groupStart: true },
-  { key: 'fish2', label: 'Manip' },
+  { key: 'fish1', label: 'Manip', groupStart: true },
+  { key: 'atb1', label: 'ATB' },
+  { key: 'fish2', label: 'Manip', groupStart: true },
+  { key: 'atb2', label: 'ATB' },
+  { key: 'fins', label: 'Fins', groupStart: true },
 ];
 
 const COLUMN_GROUPS = [
-  { key: 'row', label: '', span: 2 },
+  { key: 'pattern', label: '', span: 1 },
   { key: 'fish1', label: '1st Fish', span: 2, groupStart: true },
   { key: 'fish2', label: '2nd Fish', span: 2, groupStart: true },
+  { key: 'fins', label: '', span: 1, groupStart: true },
 ];
 
 // groupStart draws the line that opens a fish's columns.
@@ -75,6 +76,7 @@ const MAX_TABLE_HEIGHT = 560;
 const NERD_STATS_LABEL = 'Stats for nerds';
 const KEYPAD_LABEL = 'Input buttons';
 const KEYPAD_STORAGE_KEY = 'fish-fins-kai:show-keypad';
+const TOUCH_SCREEN_QUERY = '(pointer: coarse)';
 
 const ATB_UNITS = { limits: 'Limits', limit: 'Limit', refresh: 'Refresh' };
 
@@ -183,10 +185,10 @@ const ResultRow = memo(function ResultRow({
       style={{ transform: `translateY(${start}px)` }}
     >
       <PatternCell index={index} pattern={pattern} />
-      <div role="cell" className="ff8-vtable-cell">
-        {totalDrop}
-      </div>
       <div role="cell" className={cellClass({ groupStart: true })}>
+        {renderManip(fish1Sequence)}
+      </div>
+      <div role="cell" className="ff8-vtable-cell">
         <AtbCell
           limits={fish1limits}
           refreshes={fish1Refreshes}
@@ -194,10 +196,10 @@ const ResultRow = memo(function ResultRow({
           mode={mode}
         />
       </div>
-      <div role="cell" className="ff8-vtable-cell">
-        {renderManip(fish1Sequence)}
-      </div>
       <div role="cell" className={cellClass({ groupStart: true })}>
+        {renderManip(fish2Sequence)}
+      </div>
+      <div role="cell" className="ff8-vtable-cell">
         <AtbCell
           limits={fish2limits}
           refreshes={fish2Refreshes}
@@ -205,8 +207,8 @@ const ResultRow = memo(function ResultRow({
           mode={mode}
         />
       </div>
-      <div role="cell" className="ff8-vtable-cell">
-        {renderManip(fish2Sequence)}
+      <div role="cell" className={cellClass({ groupStart: true })}>
+        {totalDrop}
       </div>
       {nerdData && <NerdStats data={nerdData} />}
     </div>
@@ -238,10 +240,13 @@ export default function App() {
   const [pattern, setPattern] = useState('');
   const [mode, setMode] = useState('waves');
   const [showNerdStats, setShowNerdStats] = useState(false);
-  const [showKeypad, setShowKeypad] = useLocalStorage({
+  // Touch screens always get the buttons; with a mouse they are opt-in.
+  const isTouchScreen = useMediaQuery(TOUCH_SCREEN_QUERY);
+  const [keypadChosen, setKeypadChosen] = useLocalStorage({
     key: KEYPAD_STORAGE_KEY,
     defaultValue: false,
   });
+  const showKeypad = isTouchScreen || keypadChosen;
 
   // Both inputs stay controlled and instant; only the RNG recompute (up to
   // three limit-break simulations per row, across every matching row) and the
@@ -310,12 +315,14 @@ export default function App() {
             onChange={(event) => setPattern(event.currentTarget.value)}
             style={{ flex: 1 }}
           />
-          <Switch
-            label={KEYPAD_LABEL}
-            checked={showKeypad}
-            onChange={(event) => setShowKeypad(event.currentTarget.checked)}
-            mb={8}
-          />
+          {!isTouchScreen && (
+            <Switch
+              label={KEYPAD_LABEL}
+              checked={keypadChosen}
+              onChange={(event) => setKeypadChosen(event.currentTarget.checked)}
+              mb={8}
+            />
+          )}
         </Group>
 
         {showKeypad && (
