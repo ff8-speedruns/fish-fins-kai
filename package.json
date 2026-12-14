@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prettier-format": "prettier . --write"
   },
   "dependencies": {
     "@ff8-speedruns/ui": "github:ff8-speedruns/ff8-ui#semver:^1.1.0",
@@ -29,6 +30,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.3",
     "globals": "^17.8.0",
+    "prettier": "^3.10.3",
     "vite": "^8.2.0"
   }
 }

@@ -57,8 +57,7 @@ const formatHex = (value) => `${value} (0x${value.toString(HEX_RADIX).toUpperCas
 
 const named = (name, value) => `${name} ${value}`.replaceAll(' ', NO_BREAK_SPACE);
 
-const formatDrop = (fins, maxHp) =>
-  `${fins} ${UNITS.fins} ${UNITS.ifQuistisHpAtMost} ${maxHp}`;
+const formatDrop = (fins, maxHp) => `${fins} ${UNITS.fins} ${UNITS.ifQuistisHpAtMost} ${maxHp}`;
 
 function fishSection(title, { manip, refreshes, rngPath, rngStart, rngEnd, fins, maxHp }) {
   return {
@@ -89,9 +88,10 @@ function openingSection(row) {
     },
     {
       label: LABELS.globalDamage,
-      value: [named(UNITS.quistis, row.globaldamage_q), named(UNITS.squall, row.globaldamage_s)].join(
-        PART_SEPARATOR
-      ),
+      value: [
+        named(UNITS.quistis, row.globaldamage_q),
+        named(UNITS.squall, row.globaldamage_s),
+      ].join(PART_SEPARATOR),
     },
     { label: LABELS.pingvalIndex, value: formatHex(row.pingval_index) },
   ];

@@ -38,7 +38,10 @@ for (const row of rows) {
   );
 }
 
-assert.ok(matchingRows(rows, 'S ').every((row) => row.pattern.startsWith('S ')), 'S opener excludes sa');
+assert.ok(
+  matchingRows(rows, 'S ').every((row) => row.pattern.startsWith('S ')),
+  'S opener excludes sa'
+);
 assert.ok(matchingRows(rows, 'qasa').length > 0, 'typing without spaces still matches');
 assert.equal(dropLastMove('qa sa QS26 '), 'qa sa ');
 assert.equal(dropLastMove('qa '), '');

@@ -76,9 +76,24 @@ export function buildRow(row, qhpInput) {
     };
   }
 
-  const limits1 = limitsBetweenRng(row.rng_start_1 + 1, row.rng_end_1, qHPAfterDamage, QUISTIS_MAX_HP);
-  const limits2 = limitsBetweenRng(row.rng_start_2 + 1, row.rng_end_2, qHPAfterDamage, QUISTIS_MAX_HP);
-  const limits3 = limitsBetweenRng(row.rng_start_3 + 1, row.rng_end_3, qHPAfterDamage, QUISTIS_MAX_HP);
+  const limits1 = limitsBetweenRng(
+    row.rng_start_1 + 1,
+    row.rng_end_1,
+    qHPAfterDamage,
+    QUISTIS_MAX_HP
+  );
+  const limits2 = limitsBetweenRng(
+    row.rng_start_2 + 1,
+    row.rng_end_2,
+    qHPAfterDamage,
+    QUISTIS_MAX_HP
+  );
+  const limits3 = limitsBetweenRng(
+    row.rng_start_3 + 1,
+    row.rng_end_3,
+    qHPAfterDamage,
+    QUISTIS_MAX_HP
+  );
 
   const built = {
     index: row.index,

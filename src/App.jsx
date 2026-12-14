@@ -109,7 +109,11 @@ const AtbCell = memo(function AtbCell({ limits, refreshes, refreshesToLastLimit,
   }
 
   const primary =
-    mode === 'limits' ? <Count value={limits} unit={ATB_UNITS.limit} /> : <Count value={refreshes} />;
+    mode === 'limits' ? (
+      <Count value={limits} unit={ATB_UNITS.limit} />
+    ) : (
+      <Count value={refreshes} />
+    );
   const secondary = mode === 'limits' ? refreshes : `(${limits} ${ATB_UNITS.limit})`;
 
   return (
@@ -339,8 +343,8 @@ export default function App() {
         <Group justify="space-between" align="flex-end">
           <Stack gap={2}>
             <Text size="xs" c="dimmed">
-              <b className="kai-atb">Orange</b> is starting ATB.{' '}
-              <b className="kai-alt">Purple</b> is an alternate manip.
+              <b className="kai-atb">Orange</b> is starting ATB. <b className="kai-alt">Purple</b>{' '}
+              is an alternate manip.
             </Text>
             <Text size="xs" c="dimmed">
               <b className="kai-important">WAIT</b> means wait until Squall&apos;s thunder animation
@@ -359,7 +363,11 @@ export default function App() {
         </Group>
 
         <Box className="ff8-vtable" role="table" aria-label="Fish fin patterns">
-          <div ref={scrollRef} className="ff8-vtable-scroll" style={{ maxHeight: MAX_TABLE_HEIGHT }}>
+          <div
+            ref={scrollRef}
+            className="ff8-vtable-scroll"
+            style={{ maxHeight: MAX_TABLE_HEIGHT }}
+          >
             <div role="rowgroup" className="kai-table-head">
               <div className="ff8-vtable-head kai-grid" role="row">
                 {COLUMN_GROUPS.map((group) => (
