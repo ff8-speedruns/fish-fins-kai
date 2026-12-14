@@ -190,7 +190,7 @@ const ResultRow = memo(function ResultRow({
     >
       <PatternCell index={index} pattern={pattern} />
       <div role="cell" className={cellClass({ groupStart: true })}>
-        {renderManip(fish1Sequence)}
+        <span>{renderManip(fish1Sequence)}</span>
       </div>
       <div role="cell" className="ff8-vtable-cell">
         <AtbCell
@@ -201,7 +201,7 @@ const ResultRow = memo(function ResultRow({
         />
       </div>
       <div role="cell" className={cellClass({ groupStart: true })}>
-        {renderManip(fish2Sequence)}
+        <span>{renderManip(fish2Sequence)}</span>
       </div>
       <div role="cell" className="ff8-vtable-cell">
         <AtbCell
