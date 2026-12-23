@@ -59,6 +59,17 @@ export function limitsBetweenRng(rngStart, rngEnd, currentHp, maxHp) {
 }
 
 /**
+ * Damage Quistis takes from the fish hits written in a sequence: the second
+ * letter of a hit is its target, so "SQ24 > S Thunder" is 24.
+ */
+export function quistisDamageIn(sequence) {
+  return [...String(sequence ?? '').matchAll(/\b[SQ]Q\s?(\d+)/gi)].reduce(
+    (sum, match) => sum + Number(match[1]),
+    0
+  );
+}
+
+/**
  * Turns a data row plus the runner's pre-fight Quistis HP into everything the
  * results table needs. A row is a "reset" when Quistis would die or would be
  * left with more HP than the manip allows.
@@ -66,34 +77,31 @@ export function limitsBetweenRng(rngStart, rngEnd, currentHp, maxHp) {
 export function buildRow(row, qhpInput) {
   const qHP = parseInt(qhpInput);
   const hasQhp = String(qhpInput ?? '').length > 0;
-  const qHPAfterDamage = qHP - row.globaldamage_q;
 
-  if (hasQhp && (qHPAfterDamage > row.hp1 || qHPAfterDamage <= 0)) {
+  // Quistis's HP during each refresh window. The opening and the 1st fish's
+  // hits land before the 1st window (damage_q1); each 2nd-fish sequence's own
+  // hits land before its window (globaldamage_q counts the manip_2 path).
+  const hpFish1 = qHP - row.damage_q1;
+  const hpManip2 = qHP - row.globaldamage_q;
+  const hpManip3 = hpFish1 - quistisDamageIn(row.manip_3);
+
+  // Which second-phase manip applies depends on Quistis's HP in its window:
+  // manip_3 only when she survives its hits and is low enough for its Limit.
+  // NaN HP (nothing entered) falls through to skip 3, as before.
+  const usePhase2 = hpManip3 > row.hp3 || hpManip3 <= 0;
+  const hpFish2 = usePhase2 ? hpManip2 : hpManip3;
+
+  if (hasQhp && (hpFish1 > row.hp1 || hpFish2 <= 0)) {
     return {
       index: row.index,
       pattern: row.pattern,
-      reset: qHPAfterDamage > row.hp1 ? "Quistis's HP is too high" : 'Quistis dies',
+      reset: hpFish1 > row.hp1 ? "Quistis's HP is too high" : 'Quistis dies',
     };
   }
 
-  const limits1 = limitsBetweenRng(
-    row.rng_start_1 + 1,
-    row.rng_end_1,
-    qHPAfterDamage,
-    QUISTIS_MAX_HP
-  );
-  const limits2 = limitsBetweenRng(
-    row.rng_start_2 + 1,
-    row.rng_end_2,
-    qHPAfterDamage,
-    QUISTIS_MAX_HP
-  );
-  const limits3 = limitsBetweenRng(
-    row.rng_start_3 + 1,
-    row.rng_end_3,
-    qHPAfterDamage,
-    QUISTIS_MAX_HP
-  );
+  const limits1 = limitsBetweenRng(row.rng_start_1 + 1, row.rng_end_1, hpFish1, QUISTIS_MAX_HP);
+  const limits2 = limitsBetweenRng(row.rng_start_2 + 1, row.rng_end_2, hpManip2, QUISTIS_MAX_HP);
+  const limits3 = limitsBetweenRng(row.rng_start_3 + 1, row.rng_end_3, hpManip3, QUISTIS_MAX_HP);
 
   const built = {
     index: row.index,
@@ -105,11 +113,6 @@ export function buildRow(row, qhpInput) {
   };
   built.fish1refreshesToLastLimit =
     limits1.limits <= 1 ? built.fish1Refreshes : limits1.refreshesToLastLimit;
-
-  // Which second-phase manip applies depends on how much damage Quistis took
-  // in phase one. NaN HP (nothing entered) falls through to skip 3, as before.
-  const qPhase1HP = qHP - row.damage_q1;
-  const usePhase2 = qPhase1HP > row.hp3;
 
   const source = usePhase2
     ? { manip: row.manip_2, skip: row.skip_2, hp: row.hp2, drop: row.drop2, limits: limits2 }
